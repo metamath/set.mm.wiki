@@ -5,7 +5,7 @@ If you are already acquainted with git and github procedures, this page is possi
 But if this is your first contact to github and development under git, you might want to go through these first steps to learn how a simple contribution can be made to Metamath.
 
 ## Get-Modify-Put
-In good ol' times you simply downloaded a file, modified it, and then put it somehow back again for a contribution. Guess what! It is not that simple any more. Collaboration of dozens of contributors across all continents in a timely fashion make repository/version management tools like git indispensable.
+In good, ol' times you simply downloaded a file, modified it, and then put it somehow back again as a contribution. Guess what! It is not that simple any more. Collaboration of dozens of contributors across all continents in a timely fashion make repository/version management tools like git indispensable.
 
 This tutorial will show you the bare steps necessary to perform a simple get-modify-put cycle under this environment, starting from scratch. This is enough for occasional contributions, one-time fixes, and other small bandwidth actions. Once you have successfully contributed, you might want to learn how to act more efficiently, but that is beyond the scope of this article.
 
@@ -30,3 +30,20 @@ The open source program "git" manages a downloaded repository. On your file syst
 In order to contribute, you must have git installed. If it is not already available, in many Linux distributions you need administrative rights to add it.
 ## Github 
 Github, Inc. is a web-based service, hosting repositories of many open-source projects, among them being Metamath. You must be registered with Github as a user to use their services. Strictly speaking, you need the account only to be able to contribute to a repository.
+
+# Preparations
+## Step 1: Verify git is installed
+On a terminal/console issue the command
+`git version`
+If you receive an answer like this
+`git version 2.7.4`
+you can go on with step 2.
+
+### Step 1a: Install git
+You need to install git. Follow the instructions of your Linux distribution. On Debian based distributions
+`sudo apt-get install git`
+will usually do. This is where you need your administrative rights.
+
+## Step 2: Sign in to Github
+Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
+
