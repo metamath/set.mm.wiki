@@ -47,3 +47,9 @@ will usually do. This is where you need your administrative rights.
 ## Step 2: Sign in to Github
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
+If you find your icon on the top right corner of the page, and a click on it reveals your user name, you are already signed in and can continue with step 3.
+
+Otherwise, if you already have a Github account, sign in using your credentials.
+Else
+### Step 2a: Create a Github account
+Click on Sign up to create a new account and follow the steps. You need to enter an email address somewhere. This address is not only used during account registration, but later in communication with others commenting on your contributions, and in notifications such as a maintainer accepting your pull request.
