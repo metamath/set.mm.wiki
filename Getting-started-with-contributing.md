@@ -85,17 +85,22 @@ Issue the following command:
 
 The answer should look like
 
-`origin  https://github.com/wlammen/set.mm.git (fetch)`
+`origin  https://github.com/user/set.mm.git (fetch)`
 
-`origin  https://github.com/wlammen/set.mm.git (push)`
+`origin  https://github.com/user/set.mm.git (push)`
 
 # Step 5: Contribute
 ## Step 5a: Check out the branch you want to modify
 Most likely you want to work in the branch named develop, so replace branchname with develop then.
 
 `cd Directory/for/Repository && git checkout branchname`
+
 ## Step 5b: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
-## Step 
+## Step 5c: Commit your changes
+Now you have finished your work, it is time to make it permanent your local repository. This is done by
+
+`cd Directory/for/Repository && git commit -am 'short description of what you have done'`
+ 
 # Step 6: Syncing with origin
 There might have been a considerable time passed since you forked from the master. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. 
