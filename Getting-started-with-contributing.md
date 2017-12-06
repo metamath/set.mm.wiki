@@ -127,3 +127,6 @@ So far you have worked on your local repository on your computer. Transfer it ba
 
 # Step 8: Create a pull request
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
+
+Login to your Github account and click on `Fork`. This will not create a new fork, but get you to your existing one.
+Click on `New pull request` and fill out the form. 
