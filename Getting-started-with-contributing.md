@@ -61,12 +61,12 @@ Else
 Click on Sign up to create a new account and follow the steps. You need to enter an email address somewhere. This address is not only used during account registration, but later in communication with others commenting on your contributions, and in notifications such as a maintainer accepting your pull request.
 
 # Step 3: Create your personal fork
-We already stated it before: You cannot modify the master directly; This is left to assigned maintainers. Instead, a snapshot of the current state is taken and your personal repository is created by clicking on the Fork button on the top.
+We already stated it before: You cannot modify the origin directly; This is left to assigned maintainers. Instead, a snapshot of the current state is taken and your personal repository is created by clicking on the Fork button on the top.
 
-Note that from now on your fork and the master may diverge because contributions of others to the master are not automatically transferred to your fork.
+Note that from now on your fork and the origin may diverge because contributions of others to the origin are not automatically transferred to your fork.
 
 # Step 4: Copy your fork to your computer
-Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository to your computer. Be prepared, that the repository is quite big, in the order of several hundred MB, so make sure you have enough disk space and download volume left.
+Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository from Github to your computer. Be prepared, that the repository is quite big, in the order of several hundred MB, so make sure you have enough disk space and download volume left.
 
 Clicking on the green 'Clone or Download' button shows a text field filled with an URL like
 
