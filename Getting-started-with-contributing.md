@@ -22,8 +22,10 @@ You will need
 # Glossary explanations
 ## Repository
 The files Metamath consists of are organized in a directory. But unlike a common directory, a git repository contains beside the files also history information about how the files developed into their current state. Moreover, a file may exist in parallel in several versions, for example, in the original state, and one being modified under work. All this extra information accumulates to a current size of several hundred megabytes. We will later go and download a Metamath repository, so be prepared to set aside sufficient resources to do so.
+## Fork
+The original files of Metamath (called "origin" here) cannot be modified by normal contributors. In a development environment your modifications could too easily overwrite meanwhile contributions of others and vice versa. Instead you work on a snapshot of the Metamath files copied for your own purposes. This creates an independent fork of Metamath usually named after you. Note that this fork can go out of sync to its original, if either you modify your fork, or the origin is modified by others. The process of syncing is called "merging" in git lingo. Updating the "origin" with your contributions is done in a final step via a "pull request". You ask a maintainer of the project to merge the origin with your modified fork. You are not entitled to do it right away, and the maintainer may reject your request, or postpone its application to a later time.
 ## Branch
-The original files of Metamath (called "master") cannot be modified by normal contributors. In a development environment your modifications could too easily overwrite meanwhile contributions of others and vice versa. Instead you work on a snapshot of the Metamath files copied for your own purposes. This copying creates an independent branch of Metamath usually named after you. Note that this branch can go out of sync to its original, if either you modify your branch, or the master gets modified by others. The process of syncing is called "merging" in git lingo. Updating the "master" with your contributions is done in a final step via a "pull request". You ask a maintainer of the project to merge the master with your modified branch. You are not entitled to do it right away, and the maintainer may reject your request, or postpone its application to a later time.
+Development is carried out in parallel branches in Metamath. The branch named master is the stable one undergoing changes infrequently only. Most likely you want to contribute to develop, which is the tip of development and updated very often. Your fork contains all branches present in the origin. 
 ## Git
 The open source program "git" manages a downloaded repository. On your file system a repository appears as a simple directory. The file contents are initially those of the latest version; but you can order git to show an older state, or the modified version of another contributor instead.
 
@@ -41,7 +43,9 @@ you can go on with step 2.
 
 ### Step 1a: Install git
 You need to install git. Follow the instructions of your Linux distribution. On Debian based distributions
+
 `sudo apt-get install git`
+
 will usually do. This is where you need your administrative rights.
 
 ## Step 2: Sign in to Github
@@ -63,10 +67,34 @@ Note that from now on your fork and the master may diverge because contributions
 Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository to your computer. Be prepared, that the repository is quite big, in the order of several hundred MB, so make sure you have enough disk space and download volume left.
 
 Clicking on the green 'Clone or Download' button shows a text field filled with an URL like
+
 `https://github.com/metamath/set.mm.git`
+
 We use this URL and the 'git clone' command to download the repository. You probably want to have the repository in a specific location.
 ## Step 4a: Create a directory for the repository if necessary
 ## Step 4b: Copy the repository to your computer
 Open a terminal and issue the following command, directory and URL properly replaced
+
 `cd Directory/for/Repository && git clone URL.From.Above`
+
 The download may take some time. Get yourself a cup of coffee.
+## Step 4c: Verify the download
+Issue the following command:
+
+`cd Directory/for/Repository && git remote -v`
+
+The answer should look like
+
+`origin  https://github.com/wlammen/set.mm.git (fetch)
+origin  https://github.com/wlammen/set.mm.git (push)`
+
+# Step 5: Contribute
+## Step 5a: Check out the branch you want to modify
+Most likely you want to work in the branch named develop, so replace branchname with develop then.
+
+`cd Directory/for/Repository && git checkout branchname`
+## Step 5b: Modify the files
+This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
+## Step 
+# Step 6: Syncing with origin
+There might have been a considerable time passed since you forked from the master. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. 
