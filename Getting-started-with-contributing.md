@@ -91,6 +91,11 @@ The answer should look like
 
 `origin  https://github.com/user/set.mm.git (push)`
 
+## Step 4d: Create a remote for syncing purposes
+So far you have downloaded your forked repository. But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork. The following command prepares this step:
+
+`cd Directory/for/Repository && git remote add upstream https://github.com/metamath/set.mm.git`
+
 # Step 5: Contribute
 ## Step 5a: Check out the branch you want to modify
 Most likely you want to work in the branch named develop, so replace branchname with develop then.
@@ -105,4 +110,20 @@ Now that you have finished your work, it is time to make it permanent your local
 `cd Directory/for/Repository && git commit -am 'short description of what you have done'`
  
 # Step 6: Syncing with origin
-There might have been a considerable time passed since you forked from the master. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. 
+There might have been a considerable time passed since you forked from the master. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. The following command first fetches the modifications on origin:
+
+`cd Directory/for/Repository && git fetch upstream`
+
+and this command applies them to your local repository (replace branchname with your chosen branch, usually develop):
+
+`cd Directory/for/Repository && git merge upstream/branchname`
+
+The outcome is hopefully a success, but you may encounter occasionally a merge conflict. This happens if someone else has changed lines close to your modifications. In this case you have to go back to step 5b, and compare your lines to those in origin. The relevant locations have been marked with sequences of >>>>>>> and <<<<<<<<<<. Resolve the conflicts as needed and proceed with step 5c.
+
+# Step 7: Updating the fork
+So far you have worked on your local repository on your computer. Transfer it back to your fork on Github:
+
+`cd Directory/for/Repository && git push`
+
+# Step 8: Create a pull request
+Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
