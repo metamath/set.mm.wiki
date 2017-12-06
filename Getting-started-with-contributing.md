@@ -4,6 +4,8 @@ If you are already acquainted with git and github procedures, this page is possi
 
 But if this is your first contact to github and development under git, you might want to go through these first steps to learn how a simple contribution can be made to Metamath.
 
+You will find many more details [here](https://help.github.com/).
+
 ## Get-Modify-Put
 In good, ol' times you simply downloaded a file, modified it, and then put it somehow back again as a contribution. Guess what! It is not that simple any more. Collaboration of dozens of contributors across all continents in a timely fashion make repository/version management tools like git indispensable.
 
@@ -98,7 +100,7 @@ Most likely you want to work in the branch named develop, so replace branchname 
 ## Step 5b: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
 ## Step 5c: Commit your changes
-Now you have finished your work, it is time to make it permanent your local repository. This is done by
+Now that you have finished your work, it is time to make it permanent your local repository. This is done by
 
 `cd Directory/for/Repository && git commit -am 'short description of what you have done'`
  
