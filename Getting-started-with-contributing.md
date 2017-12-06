@@ -85,8 +85,9 @@ Issue the following command:
 
 The answer should look like
 
-`origin  https://github.com/wlammen/set.mm.git (fetch)
-origin  https://github.com/wlammen/set.mm.git (push)`
+`origin  https://github.com/wlammen/set.mm.git (fetch)`
+
+`origin  https://github.com/wlammen/set.mm.git (push)`
 
 # Step 5: Contribute
 ## Step 5a: Check out the branch you want to modify
