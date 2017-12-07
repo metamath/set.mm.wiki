@@ -1,6 +1,6 @@
 # Introduction
 ## Intended Audience
-If you are already familiar with git and github procedures, this page is possibly not for you.
+If you are already acquainted with git and github procedures, this page is possibly not for you.
 
 But if this is your first contact to github and development under git, you might want to go through these first steps to learn how a simple contribution can be made to Metamath.
 
