@@ -1,6 +1,6 @@
 # Introduction
 ## Intended Audience
-If you are already acquainted with git and github procedures, this page is possibly not for you.
+If you are already familar with git and github procedures, this page is possibly not for you.
 
 But if this is your first contact to github and development under git, you might want to go through these first steps to learn how a simple contribution can be made to Metamath.
 
@@ -33,7 +33,7 @@ The open source program "git" manages a downloaded repository. On your file syst
 
 In order to contribute, you must have git installed. If it is not already available, in many Linux distributions you need administrative rights to add it.
 ## Github 
-Github, Inc. is a web-based service, hosting repositories of many open-source projects, among them being Metamath. You must be registered with Github as a user to use their services. Strictly speaking, you need the account only to be able to contribute to a repository.
+Github, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with Github as a user to use their services. Strictly speaking, you need the account only to be able to contribute to a repository.
 
 # Preparations
 ## Step 1: Verify git is installed
@@ -110,7 +110,7 @@ Now that you have finished your work, it is time to make it permanent your local
 `cd Directory/for/Repository && git commit -am 'short description of what you have done'`
  
 # Step 6: Syncing with origin
-There might have been a considerable time passed since you forked from the master. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. The following command first fetches the modifications on origin:
+There might have been a considerable time passed since you forked from the origin. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. The following command first fetches the modifications on origin:
 
 `cd Directory/for/Repository && git fetch upstream`
 
