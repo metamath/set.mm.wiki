@@ -131,4 +131,4 @@ Be prepared to enter your GitHub account credentials on authorization request.
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
 Login to your Github account and click on `Fork`. This will not create a new fork, but get you to your existing one.
-Click on `New pull request` and fill out the form. 
+Select the modified branch from the drop down menu and click on `New pull request` and fill out the form. 
