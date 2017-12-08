@@ -2,7 +2,7 @@
 ## Intended Audience
 If you are already acquainted with git and github procedures, this page is possibly not for you.
 
-But if this is your first contact to github and development under git, you might want to go through these first steps to learn how a simple contribution can be made to Metamath.
+But if this is your first contact to github and development under git, you might want to go through these first steps to learn how a simple contribution to Metamath can be made.
 
 You will find many more details [here](https://help.github.com/).
 
@@ -33,7 +33,7 @@ The open source program "git" manages a downloaded repository. On your file syst
 
 In order to contribute, you must have git installed. If it is not already available, in many Linux distributions you need administrative rights to add it.
 ## Github 
-Github, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with Github as a user to use their services. Strictly speaking, you need the account only to be able to contribute to a repository.
+Github, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with Github as a user to use their services. Strictly speaking, you need the account only to enable contributing to a repository.
 
 # Preparations
 ## Step 1: Verify git is installed
@@ -104,8 +104,10 @@ Most likely you want to work in the branch named develop, so replace branchname 
 
 ## Step 5b: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
-## Step 5c: Commit your changes
-Now that you have finished your work, it is time to make it permanent to your local repository. This is done by
+## Step 5c: Clean your repository
+Now that you have finished your work, it is time to make it permanent to your local repository. Before, remove all freshly created temporary and back up files from the directory.
+## Step 5d: Commit your changes
+Now it is time to make it permanent to your local repository. This is done by
 
 `cd Directory/for/Repository && git commit -am 'short description of what you have done'`
  
