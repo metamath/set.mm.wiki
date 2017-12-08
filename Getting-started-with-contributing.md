@@ -107,7 +107,7 @@ This step comprises all your modifications to the files in the downloaded reposi
 ## Step 5c: Clean your repository
 Now that you have finished your work, it is time to make it permanent to your local repository. Before, remove all freshly created temporary and back up files from the directory.
 ## Step 5d: Commit your changes
-Now it is time to make it permanent to your local repository. This is done by
+Now you can commit your work. This is done by
 
 `cd Directory/for/Repository && git commit -am 'short description of what you have done'`
  
