@@ -125,6 +125,8 @@ So far you have worked on your local repository on your computer. Transfer it ba
 
 `cd Directory/for/Repository && git push`
 
+Be prepared to enter your GitHub account credentials on authorization request.
+
 # Step 8: Create a pull request
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
