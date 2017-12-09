@@ -1,39 +1,52 @@
 # Introduction
+
+This page explains how to get started committing to the Metamath "set.mm" set of axioms, definitions, and
+theorems, also known as the Metamath Proof Explorer (MPE).
+
 ## Intended Audience
-If you are already acquainted with git and github procedures, this page is possibly not for you.
 
-But if this is your first contact to github and development under git, you might want to go through these first steps to learn how a simple contribution to Metamath can be made.
+This page is primarily intended for those who have never used GitHub and git.
+You might want to go through these first steps to learn how a simple contribution to Metamath can be made.
+If you are already acquainted with git and GitHub procedures, which are extremely popular,
+this page is possibly not for you.
 
-You will find many more details [here](https://help.github.com/).
+You will find many more details in [GitHub's "help" documentation](https://help.github.com/).
 
 ## Get-Modify-Put
-In good, ol' times you simply downloaded a file, modified it, and then put it somehow back again as a contribution. Guess what! It is not that simple any more. Collaboration of dozens of contributors across all continents in a timely fashion make repository/version management tools like git indispensable.
+In good, ol' times you simply downloaded a file, modified it, and then put it somehow back again as a contribution. Guess what! It is not that simple any more. Collaboration of dozens of contributors across all continents in a timely fashion make repository/version management tools like git indispensable.  GitHub is a widely-used web-based service that makes it easy to share data managed by git.
 
 This tutorial will show you the bare steps necessary to perform a simple get-modify-put cycle under this environment, starting from scratch. This is enough for occasional contributions, one-time fixes, and other small bandwidth actions. Once you have successfully contributed, you might want to learn how to act more efficiently, but that is beyond the scope of this article.
 
 ## Prerequisites
-You will need
+
+You will need:
+
 1. An e-mail address;
-2. An internet connection with a download volume of ca. 1 GB;
-3. A Linux operating system on your computer;
+2. An internet connection with a download volume of ca. 150MB (perhaps 1 GB or more if you download everything);
+3. An operating system (these instructions focus on POSIX-like systems including Linux, MacOS, and Cygwin-on-Windows; Windows works but isn't fully convered here);
 4. (Possibly) An administrative account to install new software;
 5. A usual internet browser installed;
-6. 1 GB of free hard disk storage;
-7. Roughly 2 hours of time. The download of the repository (several hundred of MB) will hopefully go unattended, but your internet connection may be blocked for some time.
+6. 200MB of free hard disk storage (1+ GB to download everything);
+7. Roughly 10 minutes of time (roughly 2 hours of time if you download everything). The download of the repository will hopefully go unattended, but your internet connection may be blocked for some time.
 
 # Glossary explanations
+
+Understanding a few key terms will make it much easier to work with others using git and GitHub.  These terms are repository, fork, branch, git, and GitHub.
+
 ## Repository
-The files Metamath consists of are organized in a directory. But unlike a common directory, a git repository contains beside the files also history information about how the files developed into their current state. Moreover, a file may exist in parallel in several versions, for example, in the original state, and one being modified under work. All this extra information accumulates to a current size of several hundred megabytes. We will later go and download a Metamath repository, so be prepared to set aside sufficient resources to do so.
+The files processed by Metamath are organized in a directory. But unlike a common directory, a git repository also contains history information about how the files developed into their current state. Moreover, a file may exist in parallel in several versions, for example, in the original state, and one being modified under work. All this extra information accumulates to possibly hundreds of megabytes. We will later go and download a repository for set.mm, so be prepared to set aside sufficient resources to do so.
+
 ## Fork
-The original files of Metamath (called "origin" here) cannot be modified by normal contributors. In a development environment your modifications could too easily overwrite meanwhile contributions of others and vice versa. Instead you work on a snapshot of the Metamath files copied for your own purposes. This creates an independent fork of Metamath usually named after you. Note that this fork can go out of sync to its original, if either you modify your fork, or the origin is modified by others. The process of syncing is called "merging" in git lingo. Updating the "origin" with your contributions is done in a final step via a "pull request". You ask a maintainer of the project to merge the origin with your modified fork. You are not entitled to do it right away, and the maintainer may reject your request, or postpone its application to a later time.
+The original files normally processed by Metamath, such as set.mm, cannot be modified by normal contributors. This set of "original" files is called "origin" here.  In a development environment your modifications could too easily overwrite meanwhile contributions of others and vice versa. Instead you work on a snapshot of the Metamath files copied for your own purposes. This creates an independent fork of Metamath usually named after you. Note that this fork can go out of sync to its original, if either you modify your fork, or the origin is modified by others. The process of syncing is called "merging" in git lingo. Updating the "origin" with your contributions is done in a final step via a "pull request". You ask a maintainer of the project to merge the origin with your modified fork. You are not entitled to do it right away, and the maintainer may reject your request, or postpone its application to a later time.
 ## Branch
 Development is carried out in parallel branches in Metamath. The branch named master is the stable one undergoing changes infrequently only. Most likely you want to contribute to develop, which is the tip of development and updated very often. Your fork contains all branches present in the origin. 
 ## Git
 The open source program "git" manages a downloaded repository. On your file system a repository appears as a simple directory. The file contents are initially those of the latest version; but you can order git to show an older state, or the modified version of another contributor instead.
 
 In order to contribute, you must have git installed. If it is not already available, in many Linux distributions you need administrative rights to add it.
-## Github 
-Github, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with Github as a user to use their services. Strictly speaking, you need the account only to enable contributing to a repository.
+
+## GitHub 
+GitHub, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with GitHub as a user to use their services. Strictly speaking, you need the account only to enable contributing to a repository.
 
 # Preparations
 ## Step 1: Verify git is installed
@@ -50,7 +63,7 @@ You need to install git. Follow the instructions of your Linux distribution. On 
 
 will usually do. This is where you need your administrative rights.
 
-## Step 2: Sign in to Github
+## Step 2: Sign in to GitHub
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
 If you find your personal icon on the top right corner of the page, and a click on it reveals your user name, you are already signed in and can continue with step 3.
@@ -77,9 +90,12 @@ We use this URL and the 'git clone' command to download the repository. You prob
 ## Step 4b: Copy the repository to your computer
 Open a terminal and issue the following command, directory and URL properly replaced
 
-`cd Directory/for/Repository && git clone URL.From.Above`
+`cd Directory/for/Repository && git clone --depth 5 --no-single-branch URL.From.Above`
 
-The download may take some time. Get yourself a cup of coffee.
+The "--depth 5" command tells git that you only want the history of the 5 most recent changes. aka a "shallow clone".  In a shallow clone you can't see older history in the repository on your computer, but it's fast to download and takes relatively little space.
+
+Omit "--depth 5" if you want the entire history.  In this situation, the download may take some time. Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using "git fetch --unshallow").
+
 ## Step 4c: Verify the download
 Issue the following command:
 
@@ -114,7 +130,7 @@ Now you can commit your work. This is done by
 # Step 6: Syncing with origin
 There might have been a considerable time passed since you forked from the origin. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. The following command first fetches the modifications on origin:
 
-`cd Directory/for/Repository && git fetch upstream`
+`cd Directory/for/Repository && git fetch --depth 5 upstream`
 
 and this command applies them to your local repository (replace branchname with your chosen branch, usually develop):
 
