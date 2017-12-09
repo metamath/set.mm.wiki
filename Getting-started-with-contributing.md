@@ -82,13 +82,14 @@ We already stated it before: You cannot modify the origin directly; This is left
 Note that from now on your fork and the origin may diverge because contributions of others to the origin are not automatically transferred to your fork.
 
 # Step 4: Copy your fork to your computer
-Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository from Github to your computer. Be prepared, that the repository is quite big, in the order of several hundred MB, so make sure you have enough disk space and download volume left.
+Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository from Github to your computer. If you download the entire history the repository is quite big, but even a "shallow" copy can be over 100MB, so make sure you have enough disk space and download volume left.
 
-Clicking on the green 'Clone or Download' button shows a text field filled with an URL like
+Clicking on the green 'Clone or Download' button shows a text field filled with an URL like this:
 
-`https://github.com/metamath/set.mm.git`
+`https://github.com/YOUR_ACCOUNT_NAME/set.mm.git`
 
-We use this URL and the 'git clone' command to download the repository. You probably want to have the repository in a specific location.
+We will use this URL and the 'git clone' command to download the repository. You probably want to have the repository in a specific location.
+
 ## Step 4a: Create a directory for the repository if necessary
 ## Step 4b: Copy the repository to your computer
 Open a terminal and issue the following command, directory and URL properly replaced
@@ -99,52 +100,60 @@ The "--depth 5" command tells git that you only want the history of the 5 most r
 
 Omit "--depth 5" if you want the entire history.  If you download the entire history (and that's great!) the download may take some time. Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using `git fetch --unshallow`).
 
-## Step 4c: Verify the download
-Issue the following command:
+This will create a subdirectory (by default "set.mm") which contains various files and history.
 
-`cd Directory/for/Repository && git remote -v`
+## Step 4c: Verify the download
+Issue the following command (replaced "set.mm" if you used renamed your fork):
+
+`cd set.mm && git remote -v`
 
 The answer should look like
 
-`origin  https://github.com/user/set.mm.git (fetch)`
+`origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (fetch)`
 
-`origin  https://github.com/user/set.mm.git (push)`
+`origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)`
 
 ## Step 4d: Create a remote for syncing purposes
-So far you have downloaded your forked repository. But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork. The following command prepares this step:
+So far you have downloaded your forked repository. But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork. The following command prepares this step (assuming you're already in the "set.mm" directory):
 
-`cd Directory/for/Repository && git remote add upstream https://github.com/metamath/set.mm.git`
+`git remote add upstream https://github.com/metamath/set.mm.git`
 
 # Step 5: Contribute
 ## Step 5a: Check out the branch you want to modify
 Most likely you want to make a change based on the "develop" branch, and then create a new branch that represents your new contribution.
 
-`cd Directory/for/Repository && git checkout develop && git checkout -b YOUR_BRANCH_NAME`
+First, if you're not already in the correct directory, "cd" to it:
+
+`cd set.mm`
+
+Now check out your starting point, and switch to a new branch for your work (change YOUR_BRANCH_NAME to a simple name without a space that suggests what you're doing):
+
+`git checkout develop && git checkout -b YOUR_BRANCH_NAME`
 
 ## Step 5b: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
 ## Step 5c: Clean your repository
 Now that you have finished your work, it is time to make it permanent to your local repository. Before, remove all freshly created temporary and back up files from the directory.
 ## Step 5d: Commit your changes
-Now you can commit your work. This is done by
+Now you can commit your work.  You need to be in your local repository (e.g., `cd set.mm`).  This is done by:
 
-`cd Directory/for/Repository && git commit -am 'short description of what you have done'`
+`git commit -am 'short description of what you have done'`
  
 # Step 6: Syncing with origin
-There might have been a considerable time passed since you forked from the origin. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. The following command first fetches the modifications on origin:
+There might have been a considerable time passed since you forked from the origin. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. You need to be in your local repository directory (e.g., `cd set.mm`).  The following command first fetches the modifications on origin:
 
-`cd Directory/for/Repository && git fetch --depth 5 upstream`
+`git fetch --depth 5 upstream`
 
 and this command applies them to your local repository (replace develop with a different branch if you want to base off some other branch):
 
-`cd Directory/for/Repository && git merge upstream/develop`
+`git merge upstream/develop`
 
 The outcome is hopefully a success, but you may encounter occasionally a merge conflict. This happens if someone else has changed lines close to your modifications. In this case you have to go back to step 5b, and compare your lines to those in origin. The relevant locations have been marked with sequences of >>>>>>> and <<<<<<<<<<. Resolve the conflicts as needed and proceed with step 5c.
 
 # Step 7: Updating the fork
-So far you have worked on your local repository on your computer. Transfer it back to your fork on Github:
+So far you have worked on your local repository on your computer. Again, you need to be in the repository directory (`cd set.mm`).  Transfer it back to your fork on Github:
 
-`cd Directory/for/Repository && git push`
+`git push --set-upstream origin`
 
 Be prepared to enter your GitHub account credentials on authorization request.
 
