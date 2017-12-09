@@ -115,9 +115,9 @@ So far you have downloaded your forked repository. But you need a link to the or
 
 # Step 5: Contribute
 ## Step 5a: Check out the branch you want to modify
-Most likely you want to work in the branch named develop, so replace branchname with develop then.
+Most likely you want to make a change based on the "develop" branch, and then create a new branch that represents your new contribution.
 
-`cd Directory/for/Repository && git checkout branchname`
+`cd Directory/for/Repository && git checkout develop && git checkout -b YOUR_BRANCH_NAME`
 
 ## Step 5b: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
@@ -133,9 +133,9 @@ There might have been a considerable time passed since you forked from the origi
 
 `cd Directory/for/Repository && git fetch --depth 5 upstream`
 
-and this command applies them to your local repository (replace branchname with your chosen branch, usually develop):
+and this command applies them to your local repository (replace develop with a different branch if you want to base off some other branch):
 
-`cd Directory/for/Repository && git merge upstream/branchname`
+`cd Directory/for/Repository && git merge upstream/develop`
 
 The outcome is hopefully a success, but you may encounter occasionally a merge conflict. This happens if someone else has changed lines close to your modifications. In this case you have to go back to step 5b, and compare your lines to those in origin. The relevant locations have been marked with sequences of >>>>>>> and <<<<<<<<<<. Resolve the conflicts as needed and proceed with step 5c.
 
@@ -151,3 +151,5 @@ Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a dif
 
 Login to your Github account and click on `Fork`. This will not create a new fork, but get you to your existing one.
 Select the modified branch from the drop down menu and click on `New pull request` and fill out the form. 
+
+**NOTE**: Be sure to create a pull request to merge to upstream's **develop**, not to **master**.  In general, you want to contribute to the upstream **develop* branch.
