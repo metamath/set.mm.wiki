@@ -90,11 +90,19 @@ Clicking on the green 'Clone or Download' button shows a text field filled with 
 
 We will use this URL and the 'git clone' command to download the repository. You probably want to have the repository in a specific location.
 
-## Step 4a: Create a directory for the repository if necessary
+## Step 4a: Move into the local directory where you want your repository
+
+Whenever you want to manage your local copy of the repository you need to "cd" into its directory.
+So, first "cd" to where you want it to be:
+
+`cd HIGHER_DIRECTORY`
+
+The next step will create a "set.mm" subdirectory inside HIGHER_DIRECTORY.
+
 ## Step 4b: Copy the repository to your computer
 Open a terminal and issue the following command, directory and URL properly replaced
 
-`cd Directory/for/Repository && git clone --depth 5 --no-single-branch URL.From.Above`
+`git clone --depth 5 --no-single-branch URL.From.Above`
 
 The "--depth 5" command tells git that you only want the history of the 5 most recent changes. aka a "shallow clone".  In a shallow clone you can't see older history in the repository on your computer, but it's fast to download and takes relatively little space.
 
@@ -102,10 +110,16 @@ Omit "--depth 5" if you want the entire history.  If you download the entire his
 
 This will create a subdirectory (by default "set.mm") which contains various files and history.
 
-## Step 4c: Verify the download
+## Step 4c: Move into the repository's directory
+
+Whenever you want to work with the repository, you need to "cd" into its directory. E.g.:
+
+`cd set.mm`
+
+## Step 4d: Verify the download
 Issue the following command (replaced "set.mm" if you used renamed your fork):
 
-`cd set.mm && git remote -v`
+`git remote -v`
 
 The answer should look like
 
@@ -113,18 +127,19 @@ The answer should look like
 
 `origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)`
 
-## Step 4d: Create a remote for syncing purposes
+## Step 4e: Create a remote for syncing purposes
 So far you have downloaded your forked repository. But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork. The following command prepares this step (assuming you're already in the "set.mm" directory):
 
 `git remote add upstream https://github.com/metamath/set.mm.git`
 
 # Step 5: Contribute
-## Step 5a: Check out the branch you want to modify
-Most likely you want to make a change based on the "develop" branch, and then create a new branch that represents your new contribution.
 
-First, if you're not already in the correct directory, "cd" to it:
+Whenever you want to work with the repository, you need to "cd" into its directory. E.g.:
 
 `cd set.mm`
+
+## Step 5a: Check out the branch you want to modify
+Most likely you want to make a change based on the "develop" branch, and then create a new branch that represents your new contribution.
 
 Now check out your starting point, and switch to a new branch for your work (change YOUR_BRANCH_NAME to a simple name without a space that suggests what you're doing):
 
