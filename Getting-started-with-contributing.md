@@ -51,22 +51,23 @@ In order to contribute, you must have git installed. If it is not already availa
 ## GitHub 
 GitHub, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with GitHub as a user to use their services. Strictly speaking, you need the account only to enable contributing to a repository.
 
-# Preparations
-## Step 1: Verify git is installed
+# How-to
+## Step 1: Install git
+### Step 1a: Verify git is installed
 On a terminal/console issue the command
 `git version`
 If you receive an answer like this
 `git version 2.7.4`
-you can go on with step 2.
+you can go on with step 1c.
 
-### Step 1a: Install git
+### Step 1b: Install git
 You need to install git. Follow the instructions of your Linux distribution. On Debian based distributions
 
 `sudo apt-get install git`
 
 will usually do. This is where you need your administrative rights.
 
-### Step 1b: Setup git
+### Step 1c: Setup git
 
 If you haven't set up git before, you should set up your name and email address.  Do this with:
 
@@ -83,12 +84,12 @@ Else
 ### Step 2a: Create a Github account
 Click on Sign up to create a new account and follow the steps. You need to enter an email address somewhere. This address is not only used during account registration, but later in communication with others commenting on your contributions, and in notifications such as a maintainer accepting your pull request.
 
-# Step 3: Create your personal fork
+## Step 3: Create your personal fork
 We already stated it before: You cannot modify the origin directly; This is left to assigned maintainers. Instead, a snapshot of the current state is taken and your personal repository is created by clicking on the Fork button on the top.
 
 Note that from now on your fork and the origin may diverge because contributions of others to the origin are not automatically transferred to your fork.
 
-# Step 4: Copy your fork to your computer
+## Step 4: Copy your fork to your computer
 Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository from Github to your computer. If you download the entire history the repository is quite big, but even a "shallow" copy can be over 100MB, so make sure you have enough disk space and download volume left.
 
 Clicking on the green 'Clone or Download' button shows a text field filled with an URL like this:
@@ -97,7 +98,7 @@ Clicking on the green 'Clone or Download' button shows a text field filled with 
 
 We will use this URL and the 'git clone' command to download the repository. You probably want to have the repository in a specific location.
 
-## Step 4a: Move into the local directory where you want your repository
+### Step 4a: Move into the local directory where you want your repository
 
 Whenever you want to manage your local copy of the repository you need to "cd" into its directory.
 So, first "cd" to where you want it to be:
@@ -106,7 +107,7 @@ So, first "cd" to where you want it to be:
 
 The next step will create a "set.mm" subdirectory inside HIGHER_DIRECTORY.
 
-## Step 4b: Copy the repository to your computer
+### Step 4b: Copy the repository to your computer
 Open a terminal and issue the following command, directory and URL properly replaced
 
 `git clone --depth 5 --no-single-branch URL.From.Above`
@@ -117,13 +118,13 @@ Omit "--depth 5" if you want the entire history.  If you download the entire his
 
 This will create a subdirectory (by default "set.mm") which contains various files and history.
 
-## Step 4c: Move into the repository's directory
+### Step 4c: Move into the repository's directory
 
 Whenever you want to work with the repository, you need to "cd" into its directory. E.g.:
 
 `cd set.mm`
 
-## Step 4d: Verify the download
+### Step 4d: Verify the download
 Issue the following command (replaced "set.mm" if you used renamed your fork):
 
 `git remote -v`
@@ -134,18 +135,18 @@ The answer should look like
 
 `origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)`
 
-## Step 4e: Create a remote for syncing purposes
+### Step 4e: Create a remote for syncing purposes
 So far you have downloaded your forked repository. But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork. The following command prepares this step (assuming you're already in the "set.mm" directory):
 
 `git remote add upstream https://github.com/metamath/set.mm.git`
 
-# Step 5: Contribute
+## Step 5: Contribute
 
 Whenever you want to work with the repository, you need to "cd" into its directory. E.g.:
 
 `cd set.mm`
 
-## Step 5a: Check out the branch you want to modify
+### Step 5a: Check out the branch you want to modify
 Most likely you want to make a change based on the "develop" branch, and then create a new branch that represents your new contribution.
 
 Now check out your starting point, and switch to a new branch for your work (change YOUR_BRANCH_NAME to a simple name without a space that suggests what you're doing):
@@ -154,14 +155,14 @@ Now check out your starting point, and switch to a new branch for your work (cha
 
 ## Step 5b: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
-## Step 5c: Clean your repository
+### Step 5c: Clean your repository
 Now that you have finished your work, it is time to make it permanent to your local repository. Before, remove all freshly created temporary and back up files from the directory.
 ## Step 5d: Commit your changes
 Now you can commit your work.  You need to be in your local repository (e.g., `cd set.mm`).  This is done by:
 
 `git commit -am 'short description of what you have done'`
  
-# Step 6: Syncing with origin
+## Step 6: Syncing with origin
 There might have been a considerable time passed since you forked from the origin. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. You need to be in your local repository directory (e.g., `cd set.mm`).  The following command first fetches the modifications on origin:
 
 `git fetch --depth 5 upstream`
@@ -172,14 +173,14 @@ and this command applies them to your local repository (replace develop with a d
 
 The outcome is hopefully a success, but you may encounter occasionally a merge conflict. This happens if someone else has changed lines close to your modifications. In this case you have to go back to step 5b, and compare your lines to those in origin. The relevant locations have been marked with sequences of >>>>>>> and <<<<<<<<<<. Resolve the conflicts as needed and proceed with step 5c.
 
-# Step 7: Updating the fork
+## Step 7: Updating the fork
 So far you have worked on your local repository on your computer. Again, you need to be in the repository directory (`cd set.mm`).  Transfer it back to your fork on Github:
 
 `git push --set-upstream origin`
 
 Be prepared to enter your GitHub account credentials on authorization request.
 
-# Step 8: Create a pull request
+## Step 8: Create a pull request
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
 Login to your Github account and click on `Fork`. This will not create a new fork, but get you to your existing one.
