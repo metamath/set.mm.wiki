@@ -7,10 +7,11 @@ theorems, also known as the Metamath Proof Explorer (MPE).
 
 This page is primarily intended for those who have never used GitHub and git.
 You might want to go through these first steps to learn how a simple contribution to Metamath can be made.
-If you are already acquainted with git and GitHub procedures, which are extremely popular,
-this page is possibly not for you.
-
 You will find many more details in [GitHub's "help" documentation](https://help.github.com/).
+
+If you are already acquainted with git and GitHub procedures, which are extremely popular,
+this page is possibly not for you.  In that case, see
+[contributing for experts](./Experts).
 
 ## Get-Modify-Put
 In good, ol' times you simply downloaded a file, modified it, and then put it somehow back again as a contribution. Guess what! It is not that simple any more. Collaboration of dozens of contributors across all continents in a timely fashion make repository/version management tools like git indispensable.  GitHub is a widely-used web-based service that makes it easy to share data managed by git.
