@@ -152,4 +152,4 @@ Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a dif
 Login to your Github account and click on `Fork`. This will not create a new fork, but get you to your existing one.
 Select the modified branch from the drop down menu and click on `New pull request` and fill out the form. 
 
-**NOTE**: Be sure to create a pull request to merge to upstream's **develop**, not to **master**.  In general, you want to contribute to the upstream **develop* branch.
+**NOTE**: Be sure to create a pull request to merge to upstream's **develop**, not to **master**.  In general, you want to contribute to the upstream **develop** branch.
