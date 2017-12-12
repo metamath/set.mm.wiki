@@ -157,7 +157,24 @@ Now check out your starting point, and switch to a new branch for your work (cha
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
 ### Step 5c: Clean your repository
 Now that you have finished your work, it is time to make it permanent to your local repository. Before, remove all freshly created temporary and back up files from the directory.
-## Step 5d: Commit your changes
+
+### Step 5d: If you insist on doing something discouraged...
+
+Some actions (use or change) are specifically discouraged.
+In particular, some axioms and theorems are marked as "(New usage is discouraged.)".
+
+Normally you won't want to do anything discouraged.
+If you insist on doing something discouraged, and it's rare for this to be needed,
+then you need to regenerated the "discouraged" list.  Here's how to do this on POSIX systems:
+
+~~~~sh
+    ./metamath 'read set.mm' 'set width 9999' 'show discouraged' quit | grep '^SHOW DISCOURAGED.' | \
+    sed -E -e 's/^SHOW DISCOURAGED.  ?//' | LC_ALL=C sort > discouraged
+~~~~
+
+Be prepared for additional scrutiny if you're doing something discouraged!
+
+## Step 5e: Commit your changes
 Now you can commit your work.  You need to be in your local repository (e.g., `cd set.mm`).  This is done by:
 
 `git commit -am 'short description of what you have done'`
