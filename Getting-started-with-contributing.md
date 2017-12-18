@@ -122,9 +122,9 @@ Open a terminal and issue the following command, directory and URL properly repl
 
 `git clone --depth 5 --no-single-branch URL.From.Above`
 
-The "--depth 5" command tells git that you only want the history of the 5 most recent changes. aka a "shallow clone".  In a shallow clone you can't see older history in the repository on your computer, but it's fast to download and takes relatively little space.
+The "--depth 5" command tells git that you only want the history of the 5 most recent changes, aka a "shallow clone".  In a shallow clone you can't see older repository history on your computer, but it's much faster to download and takes much less space.
 
-Omit "--depth 5" if you want the entire history.  If you download the entire history (and that's great!) the download may take some time. Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using `git fetch --unshallow`).
+Omit "--depth 5" if you want the entire history on your local computer.  If you download the entire history (and that's great!) the download may take some time. Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using `git fetch --unshallow`).
 
 This will create a subdirectory (by default "set.mm") which contains various files and history.
 
