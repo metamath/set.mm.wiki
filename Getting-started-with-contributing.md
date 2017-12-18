@@ -118,6 +118,7 @@ The next step will create a "set.mm" subdirectory inside HIGHER_DIRECTORY.
 
 ### Step 4b: Copy the repository to your computer
 Open a terminal and issue the following command, directory and URL properly replaced
+(the URL will look like `https://github.com/YOUR_ACCOUNT_NAME/set.mm.git`):
 
 `git clone --depth 5 --no-single-branch URL.From.Above`
 
