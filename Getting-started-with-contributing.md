@@ -198,7 +198,14 @@ Be prepared for additional scrutiny if you're doing something discouraged!
 Now you can commit your work.  You need to be in your local repository (e.g., `cd set.mm`).  This is done by:
 
 `git commit -am 'short description of what you have done'`
- 
+
+
+## Step 5h: Dealing with problems
+
+If you've made a commit and *have not* published it publicly (using "git push" as described below), you can locally update your commit.  Just make further changes and use the "amend" option of git commit:
+
+`git commit --amend -am 'short description of what you have done'`
+
 ## Step 6: Syncing with origin (if necessary)
 
 It's best if you make smaller incremental changes and then contribute them back to set.mm.  Then you don't need to deal with conflicts between your changes and others' changes.
@@ -233,3 +240,23 @@ Login to your Github account and click on `Fork`. This will not create a new for
 Select the modified branch from the drop down menu and click on `New pull request` and fill out the form. 
 
 **NOTE**: Be sure to create a pull request to merge to upstream's **develop**, not to **master**.  In general, you want to contribute to the upstream **develop** branch.
+
+## Step 9: Handling further changes
+
+After you've published your branch with changes,
+and you want to make further changes in that branch (e.g., due to comments), you follow
+a shortened version of the process you've already done.
+
+Switch to the branch with your changes:
+
+`git checkout YOUR_BRANCH_NAME`
+
+Now make the changes.
+
+Once you're done, create a commit as usual:
+
+`git commit -am 'short description'`
+
+Then publish:
+
+`git push`
