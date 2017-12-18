@@ -181,6 +181,11 @@ Now switch to a new branch for your work (change YOUR_BRANCH_NAME to a simple na
 ### Step 5e: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
 
+Typically proofs are created using mmj2 or metamath.exe, with some other edits being directly
+using a text editor on "set.mm".
+
+Try to follow our usual [conventions](http://us.metamath.org/mpeuni/conventions.html).
+
 ### Step 5f: If you insist on doing something discouraged (RARE)
 
 Some actions (use or change) are specifically discouraged.
