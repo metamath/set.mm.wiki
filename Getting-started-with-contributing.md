@@ -74,8 +74,8 @@ will usually do. This is where you need your administrative rights.
 
 If you haven't set up git before, you should set up your name and email address.  Do this with:
 
-    `git config --global user.name "John Doe"`
-    `git config --global user.email johndoe@example.com`
+    git config --global user.name "John Doe"
+    git config --global user.email "johndoe@example.com"
 
 ## Step 2: Sign in to GitHub
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
