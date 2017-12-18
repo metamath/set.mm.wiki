@@ -175,7 +175,7 @@ Now switch to a new branch for your work (change YOUR_BRANCH_NAME to a simple na
 
 `git checkout -b YOUR_BRANCH_NAME`
 
-## Step 5e: Modify the files
+### Step 5e: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
 
 ### Step 5f: If you insist on doing something discouraged (RARE)
@@ -194,13 +194,13 @@ then you need to regenerated the "discouraged" list.  Here's how to do this on P
 
 Be prepared for additional scrutiny if you're doing something discouraged!
 
-## Step 5g: Commit your changes
+### Step 5g: Commit your changes
 Now you can commit your work.  You need to be in your local repository (e.g., `cd set.mm`).  This is done by:
 
 `git commit -am 'short description of what you have done'`
 
 
-## Step 5h: Dealing with problems
+### Step 5h: Dealing with problems
 
 If you've made a commit and *have not* published it publicly (using "git push" as described below), you can locally update your commit.  Just make further changes and use the "amend" option of git commit:
 
