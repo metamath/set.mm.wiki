@@ -151,7 +151,10 @@ Now that you've set things up, there are a few steps to apply every time you wan
 
 ### Step 5a: Change to the repository directory
 
-First, you need to "cd" (change directory) so that your current directory is the repository.
+First, you need to "cd" (change directory) so that your current directory is the repository
+if you aren't already there.  If you just completed the previous step then you
+don't need to do this.
+
 For example:
 
 `cd set.mm`
