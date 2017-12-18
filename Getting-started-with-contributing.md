@@ -6,7 +6,7 @@ theorems, also known as the Metamath Proof Explorer (MPE).
 ## Intended Audience
 
 This page is primarily intended for those who have never used GitHub and git.
-You might want to go through these first steps to learn how a simple contribution to Metamath can be made.
+You might want to go through these first steps to learn how a simple contribution to Metamath Proof Explorer can be made.
 You will find many more details in [GitHub's "help" documentation](https://help.github.com/).
 
 If you are already acquainted with git and GitHub procedures, which are extremely popular,
