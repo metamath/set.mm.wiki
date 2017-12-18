@@ -76,7 +76,9 @@ will usually do. This is where you need your administrative rights.
 
 ### Step 1c: Setup git
 
-If you haven't set up git before, you should set up your name and email address.  Do this with:
+If you haven't set up git before, you should set up your name and email address.
+Do this with the following commands (replace "John Doe" with your real name, and the
+email address with your real email address):
 
     git config --global user.name "John Doe"
     git config --global user.email "johndoe@example.com"
