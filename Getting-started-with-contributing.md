@@ -51,7 +51,10 @@ In order to contribute, you must have git installed. If it is not already availa
 ## GitHub 
 GitHub, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with GitHub as a user to use their services. Strictly speaking, you need the account only to enable contributing to a repository.
 
-# How-to
+# How-to set up for contributing
+
+There are several steps for setting up git and GitHub.
+
 ## Step 1: Install git
 ### Step 1a: Verify git is installed
 On a terminal/console issue the command
@@ -140,25 +143,42 @@ So far you have downloaded your forked repository. But you need a link to the or
 
 `git remote add upstream https://github.com/metamath/set.mm.git`
 
-## Step 5: Contribute
+# How-to contribute
 
-Whenever you want to work with the repository, you need to "cd" into its directory. E.g.:
+Now that you've set things up, there are a few steps to apply every time you want to contribute.
+
+## Step 5: Create a contribution
+
+### Step 5a: Change to the repository directory
+
+First, you need to "cd" (change directory) so that your current directory is the repository.
+For example:
 
 `cd set.mm`
 
-### Step 5a: Check out the branch you want to modify
-Most likely you want to make a change based on the "develop" branch, and then create a new branch that represents your new contribution.
+### Step 5b: Check out the branch you want to modify (the "starting branch")
 
-Now check out your starting point, and switch to a new branch for your work (change YOUR_BRANCH_NAME to a simple name without a space that suggests what you're doing):
+Most likely you want to make a change based on the "develop" branch, so to make sure your changes start on the "develop" branch do this:
 
-`git checkout develop && git checkout -b YOUR_BRANCH_NAME`
+`git checkout develop`
 
-## Step 5b: Modify the files
+### Step 5c: Update your local copy of the starting branch
+
+Pull the latest information from upstream (if you just cloned the data, this won't do much,
+but this ensures you're starting from current information):
+
+`git pull upstream`
+
+### Step 5d: Create a new branch for your work
+
+Now switch to a new branch for your work (change YOUR_BRANCH_NAME to a simple name without a space that suggests what you're doing):
+
+`git checkout -b YOUR_BRANCH_NAME`
+
+## Step 5e: Modify the files
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
-### Step 5c: Clean your repository
-Now that you have finished your work, it is time to make it permanent to your local repository. Before, remove all freshly created temporary and back up files from the directory.
 
-### Step 5d: If you insist on doing something discouraged...
+### Step 5f: If you insist on doing something discouraged (RARE)
 
 Some actions (use or change) are specifically discouraged.
 In particular, some axioms and theorems are marked as "(New usage is discouraged.)".
@@ -174,13 +194,18 @@ then you need to regenerated the "discouraged" list.  Here's how to do this on P
 
 Be prepared for additional scrutiny if you're doing something discouraged!
 
-## Step 5e: Commit your changes
+## Step 5g: Commit your changes
 Now you can commit your work.  You need to be in your local repository (e.g., `cd set.mm`).  This is done by:
 
 `git commit -am 'short description of what you have done'`
  
-## Step 6: Syncing with origin
-There might have been a considerable time passed since you forked from the origin. Meanwhile other contributions may have been applied to it, so your fork is not up-to-date any more. You need to be in your local repository directory (e.g., `cd set.mm`).  The following command first fetches the modifications on origin:
+## Step 6: Syncing with origin (if necessary)
+
+It's best if you make smaller incremental changes and then contribute them back to set.mm.  Then you don't need to deal with conflicts between your changes and others' changes.
+
+However, if a considerable time passed has passed since you forked from the origin and you created your commit, many other contributions may have been applied to it, and your fork might not be up-to-date any more.  If those other contributions conflict with your changes, then you'll need to resolve those conflicts.  If that's your circumstance, here's how to proceed.
+
+You need to be in your local repository directory (e.g., `cd set.mm`).  The following command first fetches the modifications on origin:
 
 `git fetch --depth 5 upstream`
 
@@ -188,16 +213,20 @@ and this command applies them to your local repository (replace develop with a d
 
 `git merge upstream/develop`
 
-The outcome is hopefully a success, but you may encounter occasionally a merge conflict. This happens if someone else has changed lines close to your modifications. In this case you have to go back to step 5b, and compare your lines to those in origin. The relevant locations have been marked with sequences of >>>>>>> and <<<<<<<<<<. Resolve the conflicts as needed and proceed with step 5c.
+The outcome is hopefully a success, but you may encounter occasionally a merge conflict. This happens if someone else has changed lines close to your modifications. In this case you have to go back to step 5b, and compare your lines to those in origin. The relevant locations have been marked with sequences of >>>>>>> and <<<<<<<<<<. Resolve the conflicts as needed and then create another "git commit" as described above.
 
-## Step 7: Updating the fork
-So far you have worked on your local repository on your computer. Again, you need to be in the repository directory (`cd set.mm`).  Transfer it back to your fork on Github:
+## Step 7: Publishing your changes
+
+So far you have worked on your local repository on your computer; we now need to make those changes visible to the rest of the world. Again, you need to be in the repository directory (`cd set.mm`).  Transfer it back to your fork on Github:
 
 `git push --set-upstream origin`
 
 Be prepared to enter your GitHub account credentials on authorization request.
 
 ## Step 8: Create a pull request
+
+Your changes are visible; if you want those changes incorporated, you need to create a "pull request" (also called "merge request").
+
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
 Login to your Github account and click on `Fork`. This will not create a new fork, but get you to your existing one.
