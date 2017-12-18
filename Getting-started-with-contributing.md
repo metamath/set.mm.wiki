@@ -3,6 +3,10 @@
 This page explains how to get started committing to the Metamath "set.mm" set of axioms, definitions, and
 theorems, also known as the Metamath Proof Explorer (MPE).
 
+This page is a little long, but it provides step-by-step instructions and should be easy to follow.
+If you have any questions at all, please contact the
+[Metamath mailing list](https://groups.google.com/forum/#!forum/metamath) - we'd love to help!!
+
 ## Intended Audience
 
 This page is primarily intended for those who have never used GitHub and git.
