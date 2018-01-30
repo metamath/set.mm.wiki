@@ -275,3 +275,7 @@ Once you're done, create a commit as usual:
 Then publish:
 
 `git push`
+
+# Fixing mistakes
+
+[On undoing, fixing, or removing commits in git](https://sethrobertson.github.io/GitFixUm/fixup.html] provides a step-by-step guide to fixing various problems.
