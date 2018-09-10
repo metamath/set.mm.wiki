@@ -168,9 +168,11 @@ For example:
 
 ### Step 5b: Check out the branch you want to modify (the "starting branch")
 
-Most likely you want to make a change based on the "develop" branch, so to make sure your changes start on the "develop" branch do this:
+You can base your modifications on any version of the software.  Usually you'd make a change based on the "develop" branch.  That's the default in set.mm today, but it's probably wise to make *sure* that you're starting with the "develop" branch, so do this:
 
 `git checkout develop`
+
+If you're already on the develop branch it will say `Already on "develop"` and that's fine.
 
 ### Step 5c: Update your local copy of the starting branch
 
