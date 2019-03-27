@@ -179,7 +179,7 @@ If you're already on the develop branch it will say `Already on "develop"` and t
 Pull the latest information from upstream (if you just cloned the data, this won't do much,
 but this ensures you're starting from current information):
 
-`git pull upstream`
+`git pull upstream develop`
 
 ### Step 5d: Create a new branch for your work
 
