@@ -280,4 +280,4 @@ Then publish:
 
 # Fixing mistakes
 
-[On undoing, fixing, or removing commits in git](https://sethrobertson.github.io/GitFixUm/fixup.html] provides a step-by-step guide to fixing various problems.
+[On undoing, fixing, or removing commits in git](https://sethrobertson.github.io/GitFixUm/fixup.html) provides a step-by-step guide to fixing various problems.
