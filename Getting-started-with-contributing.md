@@ -88,9 +88,9 @@ Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a dif
 
 If you find your personal icon on the top right corner of the page, and a click on it reveals your user name, you are already signed in and can continue with step 3.
 
-Otherwise, if you already have a Github account, sign in using your credentials.
+Otherwise, if you already have a GitHub account, sign in using your credentials.
 Else
-### Step 2a: Create a Github account
+### Step 2a: Create a GitHub account
 Click on Sign up to create a new account and follow the steps. You need to enter an email address somewhere. This address is not only used during account registration, but later in communication with others commenting on your contributions, and in notifications such as a maintainer accepting your pull request.
 
 ## Step 3: Create your personal fork
@@ -99,7 +99,7 @@ We already stated it before: You cannot modify the origin directly; This is left
 Note that from now on your fork and the origin may diverge because contributions of others to the origin are not automatically transferred to your fork.
 
 ## Step 4: Copy your fork to your computer
-Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository from Github to your computer. If you download the entire history the repository is quite big, but even a "shallow" copy can be over 100MB, so make sure you have enough disk space and download volume left.
+Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository from GitHub to your computer. If you download the entire history the repository is quite big, but even a "shallow" copy can be over 100MB, so make sure you have enough disk space and download volume left.
 
 Clicking on the green 'Clone or Download' button shows a text field filled with an URL like this:
 
@@ -241,7 +241,7 @@ The outcome is hopefully a success, but you may encounter occasionally a merge c
 
 ## Step 7: Publishing your changes
 
-So far you have worked on your local repository on your computer; we now need to make those changes visible to the rest of the world. Again, you need to be in the repository directory (`cd set.mm`).  Transfer it back to your fork on Github:
+So far you have worked on your local repository on your computer; we now need to make those changes visible to the rest of the world. Again, you need to be in the repository directory (`cd set.mm`).  Transfer it back to your fork on GitHub:
 
 `git push --set-upstream origin`
 
@@ -253,7 +253,7 @@ Your changes are visible; if you want those changes incorporated, you need to cr
 
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
-Login to your Github account and click on `Fork`. This will not create a new fork, but get you to your existing one.
+Login to your GitHub account and click on `Fork`. This will not create a new fork, but get you to your existing one.
 Select the modified branch from the drop down menu and click on `New pull request` and fill out the form. 
 
 **NOTE**: Be sure to create a pull request to merge to upstream's **develop**, not to **master**.  In general, you want to contribute to the upstream **develop** branch.
