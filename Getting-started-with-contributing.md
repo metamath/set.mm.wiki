@@ -6,6 +6,8 @@ theorems, also known as the Metamath Proof Explorer (MPE).
 This page is a little long, but it provides step-by-step instructions and should be easy to follow.
 If you have any questions at all, please contact the
 [Metamath mailing list](https://groups.google.com/forum/#!forum/metamath) - we'd love to help!!
+There have now been at least 48 contributors to "set.mm", so it really is doable;
+we even have a [Gource visualization of Metamath set.mm contributors over time](https://www.youtube.com/watch?v=XC1g8FmFcUU) which shows that people really have been contributing.
 
 ## Intended Audience
 
