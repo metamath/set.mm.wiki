@@ -9,6 +9,9 @@ If you have any questions at all, please contact the
 There have now been at least 48 contributors to "set.mm", so it really is doable;
 we even have a [Gource visualization of Metamath set.mm contributors over time](https://www.youtube.com/watch?v=XC1g8FmFcUU) which shows that people really have been contributing.
 
+To learn how to achieve the recommended formatting for set.mm and iset.mm prior to submitting your changes,
+see the [CONTRIBUTING.md](https://github.com/metamath/set.mm/blob/develop/CONTRIBUTING.md) page.
+
 ## Intended Audience
 
 This page is primarily intended for those who have never used GitHub and git.
