@@ -1,6 +1,6 @@
 Metamath is all about verifying proofs.  Improved automation to help create those proofs is always welcome.
 
-Existing Metamath tools already include some simple automation.  For more information, see [Metamath proof assistants](https://github.com/metamath/set.mm/wiki/Metamath-Proof-Assistants).
+Existing Metamath tools already include some simple automation.  For example, mmj2 will automatically fill in some proof steps if you prefix a step with "!". For more information, see [Metamath proof assistants](https://github.com/metamath/set.mm/wiki/Metamath-Proof-Assistants).
 
 This page points to information to help people implement improved automation for Metamath proofs, particularly using artificial intelligence (AI) and especially its subfield machine learning (ML).
 
@@ -8,7 +8,8 @@ The most relevant items today for automated proving with Metamath are:
 
 * Holophrasm, which can automatically generate Metamath proofs. See the paper ["Holophrasm: a neural Automated Theorem Prover for higher-order logic" by Daniel Whalen](https://arxiv.org/abs/1608.02644) and the related [Github repo for Holophrasm](https://github.com/dwhalen/holophrasm).
 * ["Learning to Prove Theorems by Learning to Generate Theorems" by Mingzhe Wang, Jia Deng](https://arxiv.org/abs/2002.07019)
+* OpenAI has created a number of Metamath proofs (the first ones were revealed in March 2020). See set.mm and search for "OpenAI". Their papers and models are not yet public; we eagerly await them!
 
-Other potential items include:
+There is a very large literature about automated proofs in general. For example:
 
 * ["Deep Learning for Symbolic Mathematics" (openreview.net)](https://openreview.net/pdf?id=S1eZYeHFDS).  This uses a simple seq2seq model to do simple symbolic mathematics. [There is a related HN discussion about this](https://news.ycombinator.com/item?id=21084748) - many note that it sounds too good to be true.
