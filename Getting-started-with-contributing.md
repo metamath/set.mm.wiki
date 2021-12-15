@@ -135,9 +135,9 @@ If github hangs up during the cloning, you can try to extend your 'post buffer'
 
  `git config --global http.postBuffer 100000000` 
 
-and relaunch the `git clone…
-`
-Eventually you end up This will create a subdirectory (by default "set.mm") which contains various files and history.
+and relaunch the `git clone…`
+
+Eventually you end up with  a subdirectory (by default "set.mm") which contains various files and history.
 
 ### Step 4c: Move into the repository's directory
 
