@@ -131,7 +131,13 @@ The options listed here make it faster and take less space by omitting a lot of 
 
 Omit "--depth 5" if you want the entire history on your local computer.  If you download the entire history (and that's great!) the download may take some time. Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using `git fetch --unshallow`).
 
-This will create a subdirectory (by default "set.mm") which contains various files and history.
+If github hangs up during the cloning, you can try to extend your 'post buffer'
+
+ `git config --global http.postBuffer 100000000` 
+
+and relaunch the `git clone…
+`
+Eventually you end up This will create a subdirectory (by default "set.mm") which contains various files and history.
 
 ### Step 4c: Move into the repository's directory
 
