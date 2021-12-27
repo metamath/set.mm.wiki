@@ -18,9 +18,7 @@ This page is primarily intended for those who have never used GitHub and git.
 You might want to go through these first steps to learn how a simple contribution to Metamath Proof Explorer can be made.
 You will find many more details in [GitHub's "help" documentation](https://help.github.com/).
 
-If you are already acquainted with git and GitHub procedures, which are extremely popular,
-this page is possibly not for you.  In that case, see
-[contributing for experts](./Experts).
+If you are already acquainted with git and GitHub procedures, which are extremely popular, this page is possibly not for you.  In that case, see [contributing for experts](./Experts).
 
 ## Get-Modify-Put
 In good, ol' times you simply downloaded a file, modified it, and then put it somehow back again as a contribution. Guess what! It is not that simple any more. Collaboration of dozens of contributors across all continents in a timely fashion make repository/version management tools like git indispensable.  GitHub is a widely-used web-based service that makes it easy to share data managed by git.
@@ -60,7 +58,8 @@ In order to contribute, you must have git installed. If it is not already availa
 ## GitHub 
 GitHub, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with GitHub as a user to use their services. Strictly speaking, you need the account only to enable contributing to a repository.
 
-# How-to set up for contributing
+
+# How to set up for contributing
 
 There are several steps for setting up git and GitHub.
 
@@ -88,20 +87,23 @@ email address with your real email address):
     git config --global user.name "John Doe"
     git config --global user.email "johndoe@example.com"
 
+
 ## Step 2: Sign in to GitHub
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
 If you find your personal icon on the top right corner of the page, and a click on it reveals your user name, you are already signed in and can continue with step 3.
 
-Otherwise, if you already have a GitHub account, sign in using your credentials.
-Else
+Otherwise, if you already have a GitHub account, sign in using your credentials.  Else
+
 ### Step 2a: Create a GitHub account
-Click on Sign up to create a new account and follow the steps. You need to enter an email address somewhere. This address is not only used during account registration, but later in communication with others commenting on your contributions, and in notifications such as a maintainer accepting your pull request.
+Click on Sign up to create a new account and follow the steps.  You need to enter an email address somewhere.  This address is not only used during account registration, but later in communication with others commenting on your contributions, and in notifications such as a maintainer accepting your pull request.
+
 
 ## Step 3: Create your personal fork
-We already stated it before: You cannot modify the origin directly; This is left to assigned maintainers. Instead, a snapshot of the current state is taken and your personal repository is created by clicking on the Fork button on the top.
+We already stated it before: you cannot modify the origin directly; this is left to assigned maintainers.  Instead, a snapshot of the current state is taken and your personal repository is created by clicking on the Fork button on the top.
 
 Note that from now on your fork and the origin may diverge because contributions of others to the origin are not automatically transferred to your fork.
+
 
 ## Step 4: Copy your fork to your computer
 Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository from GitHub to your computer. If you download the entire history the repository is quite big, but even a "shallow" copy can be over 100MB, so make sure you have enough disk space and download volume left.
@@ -110,7 +112,8 @@ Clicking on the green 'Clone or Download' button shows a text field filled with 
 
 `https://github.com/YOUR_ACCOUNT_NAME/set.mm.git`
 
-We will use this URL and the 'git clone' command to download the repository. You probably want to have the repository in a specific location.
+We will use this URL and the 'git clone' command to download the repository.  You probably want to have the repository in a specific location.
+
 
 ### Step 4a: Move into the local directory where you want your repository
 
@@ -121,23 +124,24 @@ So, first "cd" to where you want it to be:
 
 The next step will create a "set.mm" subdirectory inside HIGHER_DIRECTORY.
 
+
 ### Step 4b: Copy the repository to your computer
-Open a terminal and issue the following command, directory and URL properly replaced
-(the URL will look like `https://github.com/YOUR_ACCOUNT_NAME/set.mm.git`):
+Open a terminal and issue the following command, directory and URL properly replaced (the URL will look like `https://github.com/YOUR_ACCOUNT_NAME/set.mm.git`):
 
 `git clone --depth 5 --no-single-branch URL.From.Above`
 
 The options listed here make it faster and take less space by omitting a lot of history.  Here are the specifics.  The "--depth 5" command tells git that you only want the history of the 5 most recent changes, aka a "shallow clone".  In a shallow clone you can't see older repository history on your computer, but it's much faster to download and takes much less space.  The --no-single-branch option works with depth so that you get a shallow clone (history) of all the branches in the repository, not just one.
 
-Omit "--depth 5" if you want the entire history on your local computer.  If you download the entire history (and that's great!) the download may take some time. Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using `git fetch --unshallow`).
+Omit "--depth 5" if you want the entire history on your local computer.  If you download the entire history (and that's great!) the download may take some time.  Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using `git fetch --unshallow`).
 
 If github hangs up during the cloning, you can try to extend your 'post buffer'
 
- `git config --global http.postBuffer 100000000` 
+`git config --global http.postBuffer 100000000` 
 
 and relaunch the `git clone…`
 
-Eventually you end up with  a subdirectory (by default "set.mm") which contains various files and history.
+Eventually, you end up with a subdirectory (by default "set.mm") which contains various files and history.
+
 
 ### Step 4c: Move into the repository's directory
 
@@ -145,8 +149,9 @@ Whenever you want to work with the repository, you need to "cd" into its directo
 
 `cd set.mm`
 
+
 ### Step 4d: Verify the download
-Issue the following command (replaced "set.mm" if you used renamed your fork):
+Issue the following command:
 
 `git remote -v`
 
@@ -156,12 +161,26 @@ The answer should look like
 
 `origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)`
 
+(with "set.mm" replaced by the name of your fork if you renamed it).
+
+
 ### Step 4e: Create a remote for syncing purposes
-So far you have downloaded your forked repository. But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork. The following command prepares this step (assuming you're already in the "set.mm" directory):
+So far, you have downloaded your forked repository.  But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork.  The following command prepares this step (assuming you're already in the "set.mm" directory):
 
 `git remote add upstream https://github.com/metamath/set.mm.git`
 
-# How-to contribute
+Now, the command `git remote -v` should output something like
+
+`origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (fetch)`
+
+`origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)`
+
+`upstream  https://github.com/metamath/set.mm.git (fetch)`
+
+`upstream  https://github.com/metamath/set.mm.git (push)`
+
+
+# How to contribute
 
 Now that you've set things up, there are a few steps to apply every time you want to contribute.
 
