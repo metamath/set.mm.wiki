@@ -13,3 +13,8 @@ The most relevant items today for automated proving with Metamath are:
 There is a very large literature about automated proofs in general. For example:
 
 * ["Deep Learning for Symbolic Mathematics" (openreview.net)](https://openreview.net/pdf?id=S1eZYeHFDS).  This uses a simple seq2seq model to do simple symbolic mathematics. [There is a related HN discussion about this](https://news.ycombinator.com/item?id=21084748) - many note that it sounds too good to be true.
+
+There's a large set of information about using AI/ML systems, and it's being added to constantly. Here are some links:
+
+* [AI Canon](https://a16z.com/2023/05/25/ai-canon/) - some basic background information
+* [How To Finetune GPT Like Large Language Models on a Custom Dataset](https://lightning.ai/pages/blog/how-to-finetune-gpt-like-large-language-models-on-a-custom-dataset/)
