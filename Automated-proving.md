@@ -20,3 +20,4 @@ There's a large set of information about using AI/ML systems, and it's being add
 * [How To Finetune GPT Like Large Language Models on a Custom Dataset](https://lightning.ai/pages/blog/how-to-finetune-gpt-like-large-language-models-on-a-custom-dataset/)
 * [Open-Source vs. OpenAI. 8 Best Open-Source Alternatives to GPT](https://neoteric.eu/blog/open-source-vs-openai-8-best-open-source-alternatives-to-gpt/) - warning, it confuses "open source" with "available"
 * [512MB Large language models](https://github.com/jncraton/languagemodels)
+* https://github.com/bentoml/OpenLLM
