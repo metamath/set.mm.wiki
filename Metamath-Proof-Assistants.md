@@ -9,6 +9,11 @@ mmj2 comes with a detailed hands-on tutorial in its documentation folder. If you
 
 See [the main metamath page](http://us.metamath.org/#mmj2) for more on MMJ2.
 
+## Metamath-lamp
+Metamath-lamp is a browser-based proof assistant similar to mmj2.
+
+The proof assistant is available [here](https://expln.github.io/lamp/latest/index.html), and a [guide](https://lamp-guide.metamath.org/) has been written for it. David A. Wheeler has produced introductory videos for Metamath-lamp, which are available [here](https://www.youtube.com/playlist?list=PL1jSu6GGefBk3RhHW5Srpc2qxWMqhga9J).
+
 ## The Metamath program 
 The Metamath program is an ASCII-based ANSI C program with a command-line interface. Along with building and verifying Metamath proofs, it can also be used to perform batch operations on proofs, reformat Metamath files, and generate web pages. Its command-line interface mode makes it rather difficult to build long and complex proofs, but it is still interesting to learn how e.g. substitutions work. 
 
