@@ -21,3 +21,5 @@ There's a large set of information about using AI/ML systems, and it's being add
 * [Open-Source vs. OpenAI. 8 Best Open-Source Alternatives to GPT](https://neoteric.eu/blog/open-source-vs-openai-8-best-open-source-alternatives-to-gpt/) - warning, it confuses "open source" with "available"
 * [512MB Large language models](https://github.com/jncraton/languagemodels)
 * https://github.com/bentoml/OpenLLM
+* [Fine-Tuning Llama-2: A Comprehensive Case Study for Tailoring Models to Unique Applications](https://www.anyscale.com/blog/fine-tuning-llama-2-a-comprehensive-case-study-for-tailoring-models-to-unique-applications)
+
