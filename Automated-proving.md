@@ -9,6 +9,7 @@ The most relevant items today for automated proving with Metamath are:
 * Holophrasm, which can automatically generate Metamath proofs. See the paper ["Holophrasm: a neural Automated Theorem Prover for higher-order logic" by Daniel Whalen](https://arxiv.org/abs/1608.02644) and the related [Github repo for Holophrasm](https://github.com/dwhalen/holophrasm).
 * ["Learning to Prove Theorems by Learning to Generate Theorems" by Mingzhe Wang, Jia Deng](https://arxiv.org/abs/2002.07019)
 * OpenAI has created a number of Metamath proofs (the first ones were revealed in March 2020). See set.mm and search for "OpenAI". Their papers and models are not yet public; we eagerly await them!
+* [This Metamath mailing list discussion about using machine learning to create proofs](https://groups.google.com/g/metamath/c/mo6_vWj2oFI/m/2j-6OnlJBQAJ)
 
 There is a very large literature about automated proofs in general. For example:
 
