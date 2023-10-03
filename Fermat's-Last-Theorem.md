@@ -7,3 +7,5 @@ As of 2022, a proof of Fermat's Last Theorem has not been proved in any formal p
 1. See notes from Steven Nguyen at https://docs.google.com/document/d/19dXkojJJt6gq9rYLo6zbz7HpHpD9iMJJkY0LEpGqPs0/edit?usp=sharing which lists some of the pieces to using the Modularity Theorem to prove Fermat's Last Theorem. This includes some notes on mapping various concepts to (existing or proposed) metamath notation.
 
 1. Formalizing Norm Extensions and Applications to Number Theory, Maria Ines de Frutos Fernandez, Imperial College London, Machine Assisted Proofs, February 13 - 17, 2023, http://www.ipam.ucla.edu/abstract/?tid=19347&pcode=MAP2023 is about formalizing Local Class Field Theory (in Lean 3), which according to the abstract is an essential component in the proof of Fermat's Last Theorem.
+
+1. Kevin Buzzard has an EPSRC research grant to spend 5 years of [his] life formalising Fermat's Last Theorem! The grant starts in October 2024 and the first aim is to reduce the problem to theorems which were known in the 1980s. See https://mathstodon.xyz/@highergeometer/111169967335367270
