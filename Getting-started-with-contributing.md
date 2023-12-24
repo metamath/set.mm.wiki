@@ -83,7 +83,7 @@ git version
 
 If you receive an answer like this
 
-```bash
+```
 git version 2.7.4
 ```
 
@@ -191,7 +191,7 @@ git remote -v
 
 The answer should look like
 
-```bash
+```
 origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (fetch)
 origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)
 ```
@@ -208,7 +208,7 @@ git remote add upstream https://github.com/metamath/set.mm.git
 
 Now, the command `git remote -v` should output something like
 
-```bash
+```
 origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (fetch)
 origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)
 upstream  https://github.com/metamath/set.mm.git (fetch)
@@ -241,26 +241,31 @@ You can base your modifications on any version of the software.  Usually you'd m
 git checkout develop
 ```
 
-If you're already on the develop branch it will say `Already on "develop"` and that's fine.
+If you're already on the develop branch it will say `Already on 'develop'` and that's fine.
 
 ### Step 5c: Update your local copy of the starting branch
 
 Pull the latest information from upstream (if you just cloned the data, this won't do much,
 but this ensures you're starting from current information):
 
-`git pull upstream develop`
+```bash
+git pull upstream develop
+```
 
 ### Step 5d: Create a new branch for your work
 
 Now switch to a new branch for your work (change YOUR_BRANCH_NAME to a simple name without a space that suggests what you're doing):
 
-`git checkout -b YOUR_BRANCH_NAME`
+```bash
+git checkout -b YOUR_BRANCH_NAME
+```
 
 ### Step 5e: Modify the files
+
 This step comprises all your modifications to the files in the downloaded repository on your computer. Obviously, here you are on your own.
 
 Typically proofs are created using mmj2 or metamath.exe, with some other edits being directly
-using a text editor on "set.mm".
+using a text editor on `set.mm`.
 
 Try to follow our usual [conventions](http://us.metamath.org/mpeuni/conventions.html).
 
@@ -273,24 +278,28 @@ Normally you won't want to do anything discouraged.
 If you insist on doing something discouraged, and it's rare for this to be needed,
 then you need to regenerated the "discouraged" list.  Here's how to do this on POSIX systems:
 
-~~~~sh
-    ./metamath 'read set.mm' 'set width 9999' 'show discouraged' quit | grep '^SHOW DISCOURAGED.' | \
-    sed -E -e 's/^SHOW DISCOURAGED.  ?//' | LC_ALL=C sort > discouraged
-~~~~
+```bash
+./metamath 'read set.mm' 'set width 9999' 'show discouraged' quit | grep '^SHOW DISCOURAGED.' | \
+sed -E -e 's/^SHOW DISCOURAGED.  ?//' | LC_ALL=C sort > discouraged
+```
 
 Be prepared for additional scrutiny if you're doing something discouraged!
 
 ### Step 5g: Commit your changes
+
 Now you can commit your work.  You need to be in your local repository (e.g., `cd set.mm`).  This is done by:
 
-`git commit -am 'short description of what you have done'`
-
+```bash
+git commit -am 'Short description of what you have done.'
+```
 
 ### Step 5h: Dealing with problems
 
 If you've made a commit and *have not* published it publicly (using "git push" as described below), you can locally update your commit.  Just make further changes and use the "amend" option of git commit:
 
-`git commit --amend -am 'short description of what you have done'`
+```bash
+git commit --amend -am 'Short description of what you have done.'
+```
 
 ## Step 6: Syncing with origin (if necessary)
 
@@ -300,19 +309,25 @@ However, if a considerable time passed has passed since you forked from the orig
 
 You need to be in your local repository directory (e.g., `cd set.mm`).  The following command first fetches the modifications on origin:
 
-`git fetch --depth 5 upstream`
+```bash
+git fetch --depth 10 upstream
+```
 
 and this command applies them to your local repository (replace develop with a different branch if you want to base off some other branch):
 
-`git merge upstream/develop`
+```bash
+git merge upstream/develop
+```
 
-The outcome is hopefully a success, but you may encounter occasionally a merge conflict. This happens if someone else has changed lines close to your modifications. In this case you have to go back to step 5b, and compare your lines to those in origin. The relevant locations have been marked with sequences of >>>>>>> and <<<<<<<<<<. Resolve the conflicts as needed and then create another "git commit" as described above.
+The outcome is hopefully a success, but you may encounter occasionally a merge conflict. This happens if someone else has changed lines close to your modifications. In this case you have to go back to step 5b, and compare your lines to those in origin. The relevant locations have been marked with sequences of `>>>>>>>` and `<<<<<<<<<<`. Resolve the conflicts as needed and then create another `git commit` as described above.
 
 ## Step 7: Publishing your changes
 
 So far you have worked on your local repository on your computer; we now need to make those changes visible to the rest of the world. Again, you need to be in the repository directory (`cd set.mm`).  Transfer it back to your fork on GitHub:
 
-`git push --set-upstream origin`
+```bash
+git push --set-upstream origin
+```
 
 Be prepared to enter your GitHub account credentials on authorization request.
 
@@ -335,17 +350,23 @@ a shortened version of the process you've already done.
 
 Switch to the branch with your changes:
 
-`git checkout YOUR_BRANCH_NAME`
+```bash
+git checkout YOUR_BRANCH_NAME
+```
 
 Now make the changes.
 
 Once you're done, create a commit as usual:
 
-`git commit -am 'short description'`
+```bash
+git commit -am 'short description'
+```
 
 Then publish:
 
-`git push`
+```bash
+git push
+```
 
 # Fixing mistakes
 
