@@ -21,6 +21,7 @@ You will find many more details in [GitHub's "help" documentation](https://help.
 If you are already acquainted with git and GitHub procedures, which are extremely popular, this page is possibly not for you.  In that case, see [contributing for experts](./Experts).
 
 ## Get-Modify-Put
+
 In good, ol' times you simply downloaded a file, modified it, and then put it somehow back again as a contribution. Guess what! It is not that simple any more. Collaboration of dozens of contributors across all continents in a timely fashion make repository/version management tools like git indispensable.  GitHub is a widely-used web-based service that makes it easy to share data managed by git.
 
 This tutorial will show you the bare steps necessary to perform a simple get-modify-put cycle under this environment, starting from scratch. This is enough for occasional contributions, one-time fixes, and other small bandwidth actions. Once you have successfully contributed, you might want to learn how to act more efficiently, but that is beyond the scope of this article.
@@ -44,18 +45,25 @@ These instructions focus on POSIX-like operating systems including Linux, macOS,
 Understanding a few key terms will make it much easier to work with others using git and GitHub.  These terms are repository, fork, branch, git, and GitHub.
 
 ## Repository
+
 The files processed by Metamath are organized in a directory. But unlike a common directory, a git repository also contains history information about how the files developed into their current state. Moreover, a file may exist in parallel in several versions, for example, in the original state, and one being modified under work. All this extra information accumulates to possibly hundreds of megabytes. We will later go and download a repository for set.mm, so be prepared to set aside sufficient resources to do so.
 
 ## Fork
+
 The original files normally processed by Metamath, such as set.mm, cannot be modified by normal contributors. This set of "original" files is called "origin" here.  In a development environment your modifications could too easily overwrite meanwhile contributions of others and vice versa. Instead you work on a snapshot of the Metamath files copied for your own purposes. This creates an independent fork of Metamath usually named after you. Note that this fork can go out of sync to its original, if either you modify your fork, or the origin is modified by others. The process of syncing is called "merging" in git lingo. Updating the "origin" with your contributions is done in a final step via a "pull request". You ask a maintainer of the project to merge the origin with your modified fork. You are not entitled to do it right away, and the maintainer may reject your request, or postpone its application to a later time.
+
 ## Branch
-Development is carried out in parallel branches in Metamath. The branch named master is the stable one undergoing changes infrequently only. Most likely you want to contribute to develop, which is the tip of development and updated very often. Your fork contains all branches present in the origin. 
+
+Development is carried out in parallel branches in Metamath. The branch named master is the stable one undergoing changes infrequently only. Most likely you want to contribute to develop, which is the tip of development and updated very often. Your fork contains all branches present in the origin.
+
 ## Git
+
 The open source program "git" manages a downloaded repository. On your file system a repository appears as a simple directory. The file contents are initially those of the latest version; but you can order git to show an older state, or the modified version of another contributor instead.
 
 In order to contribute, you must have git installed. If it is not already available, in many Linux distributions you need administrative rights to add it.
 
-## GitHub 
+## GitHub
+
 GitHub, Inc. is a web-based service, hosting repositories of many open-source projects, among them Metamath. You must be registered with GitHub as a user to use their services. Strictly speaking, you need the account only to enable contributing to a repository.
 
 
@@ -64,17 +72,30 @@ GitHub, Inc. is a web-based service, hosting repositories of many open-source pr
 There are several steps for setting up git and GitHub.
 
 ## Step 1: Install git
+
 ### Step 1a: Verify git is installed
+
 On a terminal/console issue the command
-`git version`
+
+```bash
+git version
+```
+
 If you receive an answer like this
-`git version 2.7.4`
+
+```bash
+git version 2.7.4
+```
+
 you can go on with step 1c.
 
 ### Step 1b: Install git
+
 You need to install git. Follow the instructions of your Linux distribution. On Debian based distributions
 
-`sudo apt-get install git`
+```bash
+sudo apt install git
+```
 
 will usually do. This is where you need your administrative rights.
 
@@ -84,11 +105,13 @@ If you haven't set up git before, you should set up your name and email address.
 Do this with the following commands (replace "John Doe" with your real name, and the
 email address with your real email address):
 
-    git config --global user.name "John Doe"
-    git config --global user.email "johndoe@example.com"
-
+```bash
+git config --global user.name "John Doe"
+git config --global user.email "johndoe@example.com"
+```
 
 ## Step 2: Sign in to GitHub
+
 Open the page [Home page of set.mm](https://github.com/metamath/set.mm) in a different browser tab than this page, so that you can easily switch between this tutorial and web pages described herein.
 
 If you find your personal icon on the top right corner of the page, and a click on it reveals your user name, you are already signed in and can continue with step 3.
@@ -96,89 +119,101 @@ If you find your personal icon on the top right corner of the page, and a click 
 Otherwise, if you already have a GitHub account, sign in using your credentials.  Else
 
 ### Step 2a: Create a GitHub account
+
 Click on Sign up to create a new account and follow the steps.  You need to enter an email address somewhere.  This address is not only used during account registration, but later in communication with others commenting on your contributions, and in notifications such as a maintainer accepting your pull request.
 
-
 ## Step 3: Create your personal fork
+
 We already stated it before: you cannot modify the origin directly; this is left to assigned maintainers.  Instead, a snapshot of the current state is taken and your personal repository is created by clicking on the Fork button on the top.
 
 Note that from now on your fork and the origin may diverge because contributions of others to the origin are not automatically transferred to your fork.
 
-
 ## Step 4: Copy your fork to your computer
+
 Your work on the Metamath files is carried out off line on your computer, not on web pages and the like. So you need to copy the repository from GitHub to your computer. If you download the entire history the repository is quite big, but even a "shallow" copy can be over 100MB, so make sure you have enough disk space and download volume left.
 
 Clicking on the green 'Clone or Download' button shows a text field filled with an URL like this:
 
-`https://github.com/YOUR_ACCOUNT_NAME/set.mm.git`
+```
+https://github.com/YOUR_ACCOUNT_NAME/set.mm.git
+```
 
 We will use this URL and the 'git clone' command to download the repository.  You probably want to have the repository in a specific location.
 
-
 ### Step 4a: Move into the local directory where you want your repository
 
-Whenever you want to manage your local copy of the repository you need to "cd" into its directory.
-So, first "cd" to where you want it to be:
+Whenever you want to manage your local copy of the repository you need to `cd` into its directory.
+So, first `cd` to where you want it to be:
 
-`cd HIGHER_DIRECTORY`
+```bash
+cd HIGHER_DIRECTORY
+```
 
-The next step will create a "set.mm" subdirectory inside HIGHER_DIRECTORY.
-
+The next step will create a `set.mm` subdirectory inside HIGHER_DIRECTORY.
 
 ### Step 4b: Copy the repository to your computer
+
 Open a terminal and issue the following command, directory and URL properly replaced (the URL will look like `https://github.com/YOUR_ACCOUNT_NAME/set.mm.git`):
 
-`git clone --depth 5 --no-single-branch URL.From.Above`
+```bash
+git clone --depth 10 --no-single-branch URL.From.Above
+```
 
-The options listed here make it faster and take less space by omitting a lot of history.  Here are the specifics.  The "--depth 5" command tells git that you only want the history of the 5 most recent changes, aka a "shallow clone".  In a shallow clone you can't see older repository history on your computer, but it's much faster to download and takes much less space.  The --no-single-branch option works with depth so that you get a shallow clone (history) of all the branches in the repository, not just one.
+The options listed here make it faster and take less space by omitting a lot of history.  Here are the specifics.  The `--depth 10` command tells git that you only want the history of the 10 most recent changes, aka a "shallow clone".  In a shallow clone you can't see older repository history on your computer, but it's much faster to download and takes much less space.  The --no-single-branch option works with depth so that you get a shallow clone (history) of all the branches in the repository, not just one.
 
-Omit "--depth 5" if you want the entire history on your local computer.  If you download the entire history (and that's great!) the download may take some time.  Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using `git fetch --unshallow`).
+Omit `--depth 10` if you want the entire history on your local computer.  If you download the entire history (and that's great!) the download may take some time.  Get yourself a cup of coffee.  You can always download the full entire history later if you want it (using `git fetch --unshallow`).
 
-If github hangs up during the cloning, you can try to extend your 'post buffer'
+If github hangs up during the cloning, you can try to extend your "post buffer":
 
-`git config --global http.postBuffer 100000000` 
+```bash
+git config --global http.postBuffer 100000000
+```
 
-and relaunch the `git clone…`
+and relaunch the `git clone …` command.
 
-Eventually, you end up with a subdirectory (by default "set.mm") which contains various files and history.
-
+Eventually, you end up with a subdirectory (by default `set.mm`) which contains various files and history.
 
 ### Step 4c: Move into the repository's directory
 
-Whenever you want to work with the repository, you need to "cd" into its directory. E.g.:
+Whenever you want to work with the repository, you need to "`cd`" into its directory by typing
 
-`cd set.mm`
-
+```bash
+cd set.mm
+```
 
 ### Step 4d: Verify the download
+
 Issue the following command:
 
-`git remote -v`
+```bash
+git remote -v
+```
 
 The answer should look like
 
-`origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (fetch)`
+```bash
+origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (fetch)
+origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)
+```
 
-`origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)`
-
-(with "set.mm" replaced by the name of your fork if you renamed it).
-
+(with "`set.mm`" replaced by the name of your fork if you renamed it).
 
 ### Step 4e: Create a remote for syncing purposes
-So far, you have downloaded your forked repository.  But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork.  The following command prepares this step (assuming you're already in the "set.mm" directory):
 
-`git remote add upstream https://github.com/metamath/set.mm.git`
+So far, you have downloaded your forked repository.  But you need a link to the origin as well, so that you can easily refresh your fork with any updates applied to the origin after fork.  The following command prepares this step (assuming you're already in the `set.mm` directory):
+
+```bash
+git remote add upstream https://github.com/metamath/set.mm.git
+```
 
 Now, the command `git remote -v` should output something like
 
-`origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (fetch)`
-
-`origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)`
-
-`upstream  https://github.com/metamath/set.mm.git (fetch)`
-
-`upstream  https://github.com/metamath/set.mm.git (push)`
-
+```bash
+origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (fetch)
+origin  https://github.com/YOUR_ACCOUNT_NAME/set.mm.git (push)
+upstream  https://github.com/metamath/set.mm.git (fetch)
+upstream  https://github.com/metamath/set.mm.git (push)
+```
 
 # How to contribute
 
@@ -188,19 +223,23 @@ Now that you've set things up, there are a few steps to apply every time you wan
 
 ### Step 5a: Change to the repository directory
 
-First, you need to "cd" (change directory) so that your current directory is the repository
+First, you need to `cd` (change directory) so that your current directory is the repository
 if you aren't already there.  If you just completed the previous step then you
 don't need to do this.
 
 For example:
 
-`cd set.mm`
+```bash
+cd set.mm
+```
 
 ### Step 5b: Check out the branch you want to modify (the "starting branch")
 
-You can base your modifications on any version of the software.  Usually you'd make a change based on the "develop" branch.  That's the default in set.mm today, but it's probably wise to make *sure* that you're starting with the "develop" branch, so do this:
+You can base your modifications on any version of the software.  Usually you'd make a change based on the `develop` branch.  That's the default in set.mm today, but it's probably wise to make sure that you're starting with the `develop` branch, so do this:
 
-`git checkout develop`
+```bash
+git checkout develop
+```
 
 If you're already on the develop branch it will say `Already on "develop"` and that's fine.
 
