@@ -16,7 +16,7 @@ i.e. functions `I --> R` with finite support.
 
 For simplicity, the indices will be 0, 1, 2, etc.
 
-As such, the base of `( R freeLMod I )` are vectors `<" a_R b_R c_R ... ">`
+As such, the base of `( R freeLMod I )` are vectors `<" a_R b_R c_R ... ">` or words.
 
 Addition and multiplication is component-wise, and scalars (in ` R `) work as expected.
 
@@ -25,11 +25,33 @@ Addition and multiplication is component-wise, and scalars (in ` R `) work as ex
 The structure of power series is basically `( R freeLMod I )` but the vectors can be of infinite length (finite support not necessary),
 the indices are **bags** of variables, and the values are coefficients.
 
-A **bag** of variables is a function mapping each variable to its exponent. Thus power series are functions:
+A **bag** of variables is represented as a function `( variables --> exponents )`.
+
+Thus power series are in the form:
 
 `( ( variables --> exponents ) --> coefficients )`
 
 Addition works just like df-frlm's vector addition, but multiplication is modified to work for polynomials.
+
+#### How does multiplication work?
+
+Say we are multiplying `P .x. Q`; we know the result is in the form `( bags --> coefficients )`
+
+For each bag, some variables are given to `P` and the rest to `Q`:
+
+```
+P = 2x + 3xy
+Q = 4y + 5yy
+
+xyy --> xyy  (/)         0 0
+        xy   y           3 4 --> 12
+        x    yy          2 5 --> 10
+        (and vice versa) 0 0
+-----------------------------------
+                                 22
+```
+
+We multiply the coefficients and sum it up. Essentially accounting for all the ways we could factor a bag.
 
 ### ~ df-mpl
 
@@ -57,7 +79,7 @@ Its value is determined by ~ evlsval2 , informally:
 + `eval(c) = ( assignment --> c )` (constant polynomials are evaluated to the constants, no matter the assignment)
 + ``eval(x) = ( assignment --> (assignment`x) )`` (variables are evaluated to what the assignment assigned)
 
-. While technically ~ evlslem1 is the actual formula, it doesn't seem to be needed. But here's the formula anyway for completeness:
+For clarity, the actual formula is ~ evlslem1 :
 
 ```
 E = ( p e. B |-> ( U gsum ( b e. D |-> ( ( F ` ( p ` b ) ) .x. ( T gsum ( b oF .^ G ) ) ) ) ) )
@@ -75,7 +97,7 @@ D = { h e. ( NN0 ^m I ) | ( `' h " NN ) e. Fin }
 ---
 ( ph -> E = ( ( I evalSub S ) ` R ) )
 
-E sums over each bag, taking the coefficient of the polynomial p at the bag, and multiplying that by the product of each variable raised to the corresponding power of the bag. 
+E sums over each bag, multiplying the bag's coefficient by the product of each variable raised to the corresponding power of the bag. 
 ```
 
 ### ~ df-evl
@@ -86,15 +108,20 @@ E sums over each bag, taking the coefficient of the polynomial p at the bag, and
 
 ### ~ df-selv
 
-TODO, here's my discord comment
+selectVars takes a polynomial and factors out some variables (` J `)
 
 ```
-The comment says what selectVars does is:
 ( ( I selectVars R ) ` J ) : ( I mPoly R ) -1-1-onto-> ( J mPoly ( ( I / J ) mPoly R ) )
+```
 
-This might be useful if we only want to evaluate some variables (` J `) but not others (` I / J `).
-After I R and J, there is only one more parameter/argument: F:
+Another ability gained from this is to evaluate some variables (` J `) but not others (` I / J `).
 
+#### How?
+
+(Temporary Discord post, TODO)
+After I R and J, there is only one more parameter/argument: F (the polynomial to be factored)
+
+```
 $d c d f i j r t u x $.
 76917 df-selv $a |- selectVars = ( i e. _V , r e. _V |-> ( j e. ~P i |->
       ( f e. ( Base ` ( i mPoly r ) ) |->
@@ -109,7 +136,7 @@ $d c d f i j r t u x $.
 Let's first look at ( ( ( i evalSub t ) ` ran d ) ` ( d o. f ) )
 
 [_ A / x ]_ is an inline variable assignment, it assigns the class ` A ` to ` x `
-So t is ( J mPoly u ) where u is ( ( I / J ) mPoly R )
+So `t := ( J mPoly u )` and `u := ( ( I / J ) mPoly R )`
 
 t is ( J mPoly ( ( I / J ) mPoly R ) )
 Passing t into evalSub, we are evaluating a polynomial whose values are... polynomials in T.
