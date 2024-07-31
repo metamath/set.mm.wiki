@@ -14,9 +14,11 @@ Not everyone writes proofs the same way, so how to minimize this will depend on 
 
 ## Manual minimization
 
-Some kinds of minimization cannot be detected by current tools. Specifically, no tool currently exists to identify builder theorems.
+Some kinds of minimization cannot be detected by current tools. For instance, no tool currently exists to identify builder theorems, which can separate the relevant replacements from being done.
 
-Commutation theorems like "bicomi" and antecedent adding theorems like "a1i" and "adantr" may often be _moved up_ builder theorems, then combined with a transitivity to save a step.
+### Commutations
+
+Commutation theorems like "bicomi" may often be _moved up_ builder theorems, then combined with a transitivity to save a step.
 
 Here's a simple example. In step 2, bicomi is used. This commutation theorem is moved up (albii is a builder theorem) to step 3. There, it can be combined with bitrd into bitr3i, saving a step.
 
@@ -28,14 +30,16 @@ Here's a "random" theorem that uses bicomi. This time, we move the theorem 5 ste
 
 ![suppvalbr](https://github.com/user-attachments/assets/61cbb8de-91d2-49e5-929e-6efdca503997)
 
+### Antecedent additions
+
+Theorems like a1i and adantr can also be moved up. When they are, a few more steps do not have an antecedent, so in effect the number of symbols are reduced! A metamath proof uses bytes to build a formula, so reducing symbols often reduces compressed proof bytes.
+
 As an exercise, try to find the minimization here:
 
 ![reldm](https://github.com/user-attachments/assets/b8c55c07-1c38-4955-8213-cb113bde578b)
 
 <details><summary>answers</summary>
-a1i can be moved after syl5rbb (which changes to eqtr2i) where it can be combined with bitrd
-
-Note that even if a1i did not combine with anything, moving it after syl5rbb is **still** likely to shorten the compressed proof. This is because now there's 1 fewer step that has the antecedent, and fewer symbols corresponds to fewer compressed proof bytes used to build the wff.
+a1i can be moved after syl5rbb (which changes to eqtr2i) where as a bonus it can be combined with bitrd
 
 Another solution is to replace ax-mp with mp1i and use some 3bitr* instead of bitrd, though it costs a little bit to add the antecedent.
 </details>
