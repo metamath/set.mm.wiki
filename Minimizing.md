@@ -14,7 +14,7 @@ Not everyone writes proofs the same way, so how to minimize this will depend on 
 
 ## Manual minimization
 
-Some kinds of minimization cannot be detected by current tools. For instance, no tool currently exists to identify builder theorems, which can separate the relevant replacements from being done.
+Some kinds of minimization cannot be detected by current tools. For instance, no tool currently exists to identify builder theorems, which allow steps to be switched, effectively requiring a replacement of multiple steps with multiple steps, which of course cannot be done by current tools.
 
 ### Commutations
 
@@ -26,20 +26,28 @@ original | lift bicomi
 ---------|------------
 ![ralcom4: original](https://github.com/user-attachments/assets/236b6dd3-a60d-46e9-bd6c-4150c8b74c8c) | ![ralcom4: move bicomi](https://github.com/user-attachments/assets/1500419b-f735-4933-b259-780da888015a)
 
-Here's a "random" theorem that uses bicomi. This time, we move the theorem 5 steps up so that it can be combined with 3eqtrd. As you can see, antecedent adding theorems also count as builder theorems. And of course, minimize_all cannot find this because the builder theorems act as opaque intermediates.
+Here's a "random" theorem that uses bicomi. This time, we move the theorem 5 steps up so that it can be combined with 3eqtrd. As you can see, antecedent adding theorems also count as builder theorems.
 
 ![suppvalbr](https://github.com/user-attachments/assets/61cbb8de-91d2-49e5-929e-6efdca503997)
 
-### Antecedent additions
+### Antecedent adders
 
-Theorems like a1i and adantr can also be moved up. When they are, a few more steps do not have an antecedent, so in effect the number of symbols are reduced! A metamath proof uses bytes to build a formula, so reducing symbols often reduces compressed proof bytes.
+Builder theorems themselves may also be moved around. There are two mostly independent sets of builders: ones that remove antecedents, and ones that remove something from both sides of an equality or biconditional, which will be called consequent builders. (The latter generally must go in a specific order, while some antecedent builders can be switched with other antecedent builders. But more common is switching antecedent and consequent builders)
+
+A metamath proof uses bytes to build a formula, so reducing symbols often reduces compressed proof bytes! To do this,
+* we do the step that eliminates the most symbols as soon as possible, or
+* if something can be eliminated before a conclusion is split into two or more hypotheses like oveq12d, then it's better to do that once before the split rather than twice after the split
+
+Most consequent builders remove 2 constant symbols from each side of an equality or biconditional, plus 2 times however many variable/class symbols are removed; antecedent builders may generally remove little to humongous amounts of symbols.
 
 As an exercise, try to find the minimization here:
 
 ![reldm](https://github.com/user-attachments/assets/b8c55c07-1c38-4955-8213-cb113bde578b)
 
 <details><summary>answers</summary>
-a1i can be moved after syl5rbb (which changes to eqtr2i) where as a bonus it can be combined with bitrd
+(None of the text above describe either manual minimization I found ;)
 
-Another solution is to replace ax-mp with mp1i and use some 3bitr* instead of bitrd, though it costs a little bit to add the antecedent.
++ a1i can be moved after syl5rbb (which changes to eqtr2i) where as a bonus it can be combined with bitrd
++ Replace ax-mp with mp1i and using some 3bitr* instead of bitrd would also technically shorten the proof, though it's obviously a worse option.
+
 </details>
