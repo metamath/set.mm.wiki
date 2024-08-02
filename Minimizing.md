@@ -30,6 +30,8 @@ Here's a "random" theorem that uses bicomi. This time, we move the theorem 5 ste
 
 ![suppvalbr](https://github.com/user-attachments/assets/61cbb8de-91d2-49e5-929e-6efdca503997)
 
+(A better save is to move step 19 after step 10, adding a transitivity step and removing bicomi, step 20 and step 21; this saves two steps instead of one)
+
 ### Antecedent adders
 
 Builder theorems themselves may also be moved around. There are two mostly independent sets of builders: ones that remove antecedents, and ones that remove something from both sides of an equality or biconditional, which will be called consequent builders. (The latter generally must go in a specific order, while some antecedent builders can be switched with other antecedent builders. But more common is switching antecedent and consequent builders)
