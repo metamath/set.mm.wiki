@@ -47,9 +47,9 @@ As an exercise, try to find the minimization here:
 ![reldm](https://github.com/user-attachments/assets/b8c55c07-1c38-4955-8213-cb113bde578b)
 
 <details><summary>answers</summary>
-(None of the text above describe either manual minimization I found ;)
+(None of the text above exactly describe either manual minimization I found ;)
 
 + a1i can be moved after syl5rbb (which changes to eqtr2i) where as a bonus it can be combined with bitrd
-+ Replace ax-mp with mp1i and using some 3bitr* instead of bitrd would also technically shorten the proof, though it's obviously a worse option.
++ Replacing ax-mp with mp1i and using some 3bitr* instead of bitrd would also technically shorten the proof, though it's obviously a worse option.
 
 </details>
