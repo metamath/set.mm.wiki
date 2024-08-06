@@ -26,7 +26,7 @@ original | lift bicomi
 ---------|------------
 ![ralcom4: original](https://github.com/user-attachments/assets/236b6dd3-a60d-46e9-bd6c-4150c8b74c8c) | ![ralcom4: move bicomi](https://github.com/user-attachments/assets/1500419b-f735-4933-b259-780da888015a)
 
-Here's a "random" theorem that uses bicomi. This time, we move the theorem 5 steps up so that it can be combined with 3eqtrd. As you can see, antecedent adding theorems also count as builder theorems.
+Here's a "random" theorem that uses bicomi. This time, we move bicomi 5 steps up so that it can be combined with 3eqtrd. As you can see, antecedent adding theorems also count as builder theorems.
 
 ![suppvalbr](https://github.com/user-attachments/assets/61cbb8de-91d2-49e5-929e-6efdca503997)
 
