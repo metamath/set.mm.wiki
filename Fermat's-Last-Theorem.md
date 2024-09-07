@@ -13,4 +13,4 @@ As of 2022, a proof of Fermat's Last Theorem has not been proved in any formal p
 1. There is a formalization in Lean for the case where the exponent is a regular prime.
 Alex J. Best, Christopher Birkbeck, Riccardo Brasca, Eric Rodriguez Boidi (2023), "Fermat's Last Theorem for regular primes", https://arxiv.org/abs/2305.08955
 
-1. Kevin Buzzard has an EPSRC research grant to spend 5 years of [his] life formalising Fermat's Last Theorem! The grant starts in October 2024 and the first aim is to reduce the problem to theorems which were known in the 1980s. See https://mathstodon.xyz/@highergeometer/111169967335367270 . This will be in Lean and run as an open source project: https://mathstodon.xyz/@xenaproject/111170563403967905
+1. Kevin Buzzard and Richard Taylor are leading a project to formalize Fermat's Last Theorem in Lean. This is being done as an open source project: for more details see [Fermat's Last Theorem](https://github.com/ImperialCollegeLondon/FLT?tab=readme-ov-file) and [A Blueprint for Fermat’s Last Theorem](https://imperialcollegelondon.github.io/FLT/blueprint/).
