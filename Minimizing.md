@@ -20,7 +20,7 @@ Some kinds of minimization cannot be detected by current tools. For instance, no
 
 Commutation theorems like "bicomi" may often be _moved up_ builder theorems, then combined with a transitivity to save a step.
 
-Here's a simple example. In step 2, bicomi is used. This commutation theorem is moved up (albii is a builder theorem) to step 3. There, it can be combined with bitrd into bitr3i, saving a step.
+Here's a simple example. In step 2, bicomi is used. This commutation theorem is moved up (albii is a builder theorem) to step 3. There, it can be combined with bitri into bitr3i, saving a step.
 
 original | lift bicomi
 ---------|------------
@@ -49,7 +49,7 @@ As an exercise, try to find the minimization here:
 <details><summary>answers</summary>
 (None of the text above exactly describe either manual minimization I found ;)
 
-+ a1i can be moved after syl5rbb (which changes to eqtr2i) where as a bonus it can be combined with bitrd
++ a1i can be moved after syl5rbb (which changes to bitr2i) where as a bonus it can be combined with bitrd
 + Replacing ax-mp with mp1i and using some 3bitr* instead of bitrd would also technically shorten the proof, though it's obviously a worse option.
 
 </details>
