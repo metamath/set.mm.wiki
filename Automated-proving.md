@@ -24,4 +24,5 @@ There's a large set of information about using AI/ML systems, and it's being add
 * [512MB Large language models](https://github.com/jncraton/languagemodels)
 * https://github.com/bentoml/OpenLLM
 * [Fine-Tuning Llama-2: A Comprehensive Case Study for Tailoring Models to Unique Applications](https://www.anyscale.com/blog/fine-tuning-llama-2-a-comprehensive-case-study-for-tailoring-models-to-unique-applications)
+* [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) by (Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)
 
