@@ -14,3 +14,5 @@ As of 2022, a proof of Fermat's Last Theorem has not been proved in any formal p
 Alex J. Best, Christopher Birkbeck, Riccardo Brasca, Eric Rodriguez Boidi (2023), "Fermat's Last Theorem for regular primes", https://arxiv.org/abs/2305.08955
 
 1. Kevin Buzzard and Richard Taylor are leading a project to formalize Fermat's Last Theorem in Lean. This is being done as an open source project: for more details see [Fermat's Last Theorem](https://github.com/ImperialCollegeLondon/FLT?tab=readme-ov-file) and [A Blueprint for Fermat’s Last Theorem](https://imperialcollegelondon.github.io/FLT/blueprint/).
+
+1. Another site describing a proof in detail is [Automorphy lifting](https://web.stanford.edu/~dkim04/automorphy-lifting/) (navigate via the left sidebar) from Richard Taylor. This is generally a similar approach to the one found in the links above from Kevin Buzzard and Richard Taylor.
