@@ -26,16 +26,13 @@ The following cannot be broken up for rewrapping:
 
 ## Two spaces after `.?!:`
 
-metamath.exe will change one space to two spaces after `.?!:` when after the space there is a capital letter or opening punctuation `(['"`.
+metamath.exe will change one space to two spaces after `.?!:` when a capital letter or opening punctuation `(['"` follows the space.
 
 - This means `~` (links), `` ` `` (math markup), `_` (italics), `123` (numbers), `abc` (lowercase letters), etc. are exceptions:\
   if the next sentence starts with these, only one space separates it from the previous sentence.
 
 Exception: if the character before a `.` is a capital letter, the code assumes it's someone's initials and it's ignored.
 
-Excpetion: ` p.` (with the space before `p`) to keep spacing akin to "page 5".
-
-Characters marking the start of a sentence: a capital letter, or `(['"`
-Characters marking the end of a sentence: `.,;:?!)]'"` (when followed by a space)
+Excpetion: ` p.` (note the space before `p`) to keep spacing akin to "page 5".
 
 ## A period `.` is added if the comment ends in a lowercase letter.
