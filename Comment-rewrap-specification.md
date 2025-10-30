@@ -6,6 +6,8 @@ It's a little bit faster to not have to rewrap, which requires knowledge of how 
 
 ## Only comments before `$a` and `$p` statements get rewrapped
 
+There is a good argument that headers should have a standard format, but this is not currently enforced by the current rewrap check.
+
 ## Comments with raw HTML do not get rewrapped
 
 ## No trailing whitespace
