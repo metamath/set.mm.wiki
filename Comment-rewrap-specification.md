@@ -61,8 +61,4 @@ Exception: if the character before a `.` is a capital letter, the code assumes i
 
 Exception: ` p.` (note the space before `p`) to keep spacing akin to "page 5".
 
-## Don't break right after a lone start punctuation or right before a lone end punctuation
-
-In this case
-
 ## A period `.` is added if the comment ends in a lowercase letter.
