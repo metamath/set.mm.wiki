@@ -1,6 +1,6 @@
 # Comment rewrap specification
 
-This documents how metamath.exe rewraps comments (different from documenting [how to rewrap](https://github.com/metamath/set.mm/blob/develop/CONTRIBUTING.md#formatting-recommendation-prior-to-submitting-a-pull-request)).
+This documents how metamath.exe rewraps comments (different from documenting [how to rewrap](https://github.com/metamath/set.mm/blob/develop/CONTRIBUTING.md#formatting-recommendation-prior-to-submitting-a-pull-request), which new users probably want to see instead).
 
 It's a little bit faster to not have to rewrap, which requires knowledge of how formatting works:
 
