@@ -256,9 +256,10 @@ the conventions is not always possible, so this should be done on a best-efforts
 
 ## Additional references
 
-+ ~ conventions
-+ ~ conventions-labels
-+ ~ conventions-comments
++ The comments of the following statements in the database set.mm:
+  + ~ conventions
+  + ~ conventions-labels
+  + ~ conventions-comments
 + <https://github.com/metamath/set.mm/blob/develop/CONTRIBUTING.md>
 
 This might be useful:
