@@ -30,7 +30,7 @@ Here's a "random" theorem that uses bicomi. This time, we move bicomi 5 steps up
 
 ![suppvalbr](https://github.com/user-attachments/assets/61cbb8de-91d2-49e5-929e-6efdca503997)
 
-(A better save is to move step 19 after step 10, adding a transitivity step and removing bicomi, step 20, 21, and 22; this saves three steps instead of one)
+(A better save is more involved, saving even more steps: <https://us.metamath.org/mpeuni/suppvalbr.html>)
 
 ### Antecedent adders
 
