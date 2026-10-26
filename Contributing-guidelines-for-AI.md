@@ -234,6 +234,10 @@ It is more readable to merge them:
 There is a preference for stating more general theorems, because that increases
 their usability, and for using fewer axioms in proofs.
 
+There is a preference for shorter proofs; the length of a proof is the number
+of capital letters in its compressed proof block. The preference for fewer axioms
+overrides this.
+
 ## Labels
 
 Make a label corresponding to ~ conventions-labels and consistent with the labels
