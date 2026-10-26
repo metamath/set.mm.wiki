@@ -240,6 +240,17 @@ Make a label corresponding to ~ conventions-labels and consistent with the label
 that already exist, while keeping labels short. Full consistency and adherence to
 the conventions is not always possible, so this should be done on a best-efforts basis.
 
+## Useful tools
+
+### CLI tools
+
+- [metamath.exe](https://github.com/metamath/metamath-exe) (also from `sudo apt update` and `sudo apt install metamath`)
+- [metamath-knife](https://github.com/metamath/metamath-knife)
+
+### Other common tools
+
+mmj2, metamath-lamp, and yamma are also useful, especially to humans: <https://us.metamath.org/other.html#assistants>
+
 ## Additional checklist before making a PR
 
 - [ ] **Size of pull requests**: Make small and localized commits. Each commit should
